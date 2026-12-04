@@ -24,7 +24,6 @@ GitHub: https://github.com/sushmithamgcs24-crypto/Cancer_trend_visualization
 
 
 ## Project structure
-
 ```
 cancer_project/
 ├── README.md
@@ -33,7 +32,8 @@ cancer_project/
 ├── data/
 │   ├── raw/          original files, not committed
 │   └── processed/    cleaned outputs written by the pipeline
-├── notebooks/        EDA notebooks (optional)
+├── notebooks/
+│   └── DEV_project_review.ipynb   project review notebook
 ├── src/
 │   ├── config.py           paths, name maps, valid ranges
 │   ├── utils.py            missing-value and IQR outlier tables
