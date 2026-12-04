@@ -1,0 +1,107 @@
+City,Site of Cancer,Sex,Incident Cancer,Time-Frame,Cumulative Age Range,State,Fraction of Total Population
+Delhi,Lip,Male,137,2012-2014,0-75 +,Delhi,0.000004959816795
+Delhi,Tongue,Male,2004,2012-2014,0-75 +,Delhi,0.00007255089677
+Delhi,Mouth,Male,2316,2012-2014,0-75 +,Delhi,0.00008384624597
+Delhi,Salivary Gland,Male,206,2012-2014,0-75 +,Delhi,0.000007457826714
+Delhi,Tonsil,Male,473,2012-2014,0-75 +,Delhi,0.00001712403901
+Delhi,Oth. Oropharynx,Male,379,2012-2014,0-75 +,Delhi,0.00001372095303
+Delhi,Nasopharynx,Male,141,2012-2014,0-75 +,Delhi,0.000005104628964
+Delhi,Hypopharynx,Male,454,2012-2014,0-75 +,Delhi,0.0000164361812
+Delhi,Pharynx Unspecified,Male,104,2012-2014,0-75 +,Delhi,0.000003765116399
+Delhi,Oseophagus,Male,1308,2012-2014,0-75 +,Delhi,0.00004735357933
+Delhi,Stomach,Male,806,2012-2014,0-75 +,Delhi,0.00002917965209
+Delhi,Small Intenstine,Male,114,2012-2014,0-75 +,Delhi,0.000004127146822
+Delhi,Colon,Male,810,2012-2014,0-75 +,Delhi,0.00002932446426
+Delhi,Rectum,Male,661,2012-2014,0-75 +,Delhi,0.00002393021096
+Delhi,Anus and Anal Canal,Male,171,2012-2014,0-75 +,Delhi,0.000006190720233
+Delhi,Liver,Male,825,2012-2014,0-75 +,Delhi,0.0000298675099
+Delhi,Gallbladder etc,Male,1123,2012-2014,0-75 +,Delhi,0.0000406560165
+Delhi,Pancreas,Male,489,2012-2014,0-75 +,Delhi,0.00001770328769
+Delhi,"Nose, Sinus, etc ",Male,107,2012-2014,0-75 +,Delhi,0.000003873725526
+Delhi,Larynx,Male,1545,2012-2014,0-75 +,Delhi,0.00005593370035
+Delhi,Lung etc.,Male,3249,2012-2014,0-75 +,Delhi,0.0001176236844
+Delhi,Other Thoracic Organs,Male,88,2012-2014,0-75 +,Delhi,0.000003185867722
+Delhi,Bone,Male,521,2012-2014,0-75 +,Delhi,0.00001886178504
+Delhi,Melanoma of Skin,Male,244,2012-2014,0-75 +,Delhi,0.000008833542321
+Delhi,Other Skin,Male,265,2012-2014,0-75 +,Delhi,0.00000959380621
+Delhi,Mesothelioma,Male,4,2012-2014,0-75 +,Delhi,0.0000001448121692
+Delhi,Kaposi Sarcoma,Male,0,2012-2014,0-75 +,Delhi,0
+Delhi,Conn. and Soft Tissue,Male,441,2012-2014,0-75 +,Delhi,0.00001596554165
+Delhi,Breast,Male,315,2012-2014,0-75 +,Delhi,0.00001140395832
+Delhi,Penis,Male,195,2012-2014,0-75 +,Delhi,0.000007059593249
+Delhi,Prostate,Male,2020,2012-2014,0-75 +,Delhi,0.00007313014545
+Delhi,Testis,Male,233,2012-2014,0-75 +,Delhi,0.000008435308856
+Delhi,Other Male Genital,Male,53,2012-2014,0-75 +,Delhi,0.000001918761242
+Delhi,Kidney etc.,Male,582,2012-2014,0-75 +,Delhi,0.00002107017062
+Delhi,Renal Pelvis,Male,2,2012-2014,0-75 +,Delhi,0.0000000724060846
+Delhi,Ureter,Male,7,2012-2014,0-75 +,Delhi,0.0000002534212961
+Delhi,Bladder,Male,1296,2012-2014,0-75 +,Delhi,0.00004691914282
+Delhi,Uns. Urinary Organ,Male,31,2012-2014,0-75 +,Delhi,0.000001122294311
+Delhi,Eye,Male,106,2012-2014,0-75 +,Delhi,0.000003837522484
+Delhi,"Brain, Nervous System",Male,1054,2012-2014,0-75 +,Delhi,0.00003815800659
+Delhi,Thyroid,Male,256,2012-2014,0-75 +,Delhi,0.000009267978829
+Delhi,Adrenal Gland,Male,45,2012-2014,0-75 +,Delhi,0.000001629136904
+Delhi,Hodgkins Disease,Male,454,2012-2014,0-75 +,Delhi,0.0000164361812
+Delhi,NHL,Male,1322,2012-2014,0-75 +,Delhi,0.00004786042192
+Delhi,Malignant Imn.Prol D,Male,4,2012-2014,0-75 +,Delhi,0.0000001448121692
+Delhi,Multiple Myeloma,Male,567,2012-2014,0-75 +,Delhi,0.00002052712498
+Delhi,Lymphoid Leukaemia,Male,978,2012-2014,0-75 +,Delhi,0.00003540657537
+Delhi,Myeloid Leukaemia,Male,764,2012-2014,0-75 +,Delhi,0.00002765912432
+Delhi,Leukaemia Uns,Male,185,2012-2014,0-75 +,Delhi,0.000006697562826
+Delhi,"CMD, O&U, LHM",Male,21,2012-2014,0-75 +,Delhi,0.0000007602638883
+Delhi,Other and Unspecified,Male,155,2012-2014,0-75 +,Delhi,0.000005611471557
+Delhi,Lip,Female,40,2012-2014,0-75+,Delhi,0.00000164602063
+Delhi,Tongue,Female,627,2012-2014,0-75+,Delhi,0.00002580137337
+Delhi,Mouth,Female,614,2012-2014,0-75+,Delhi,0.00002526641667
+Delhi,Salivary Gland,Female,120,2012-2014,0-75+,Delhi,0.00000493806189
+Delhi,Tonsil,Female,75,2012-2014,0-75+,Delhi,0.000003086288681
+Delhi,Oth. Oropharynx,Female,60,2012-2014,0-75+,Delhi,0.000002469030945
+Delhi,Nasopharynx,Female,58,2012-2014,0-75+,Delhi,0.000002386729913
+Delhi,Hypopharynx,Female,96,2012-2014,0-75+,Delhi,0.000003950449512
+Delhi,Pharynx Unspecified,Female,31,2012-2014,0-75+,Delhi,0.000001275665988
+Delhi,Oesophagus,Female,723,2012-2014,0-75+,Delhi,0.00002975182289
+Delhi,Stomach,Female,482,2012-2014,0-75+,Delhi,0.00001983454859
+Delhi,Small Intenstine,Female,66,2012-2014,0-75+,Delhi,0.000002715934039
+Delhi,Colon,Female,511,2012-2014,0-75+,Delhi,0.00002102791355
+Delhi,Rectum,Female,425,2012-2014,0-75+,Delhi,0.00001748896919
+Delhi,Anus and Anal Canal,Female,68,2012-2014,0-75+,Delhi,0.000002798235071
+Delhi,Liver,Female,404,2012-2014,0-75+,Delhi,0.00001662480836
+Delhi,Gallbladder etc,Female,2320,2012-2014,0-75+,Delhi,0.00009546919653
+Delhi,Pancreas,Female,355,2012-2014,0-75+,Delhi,0.00001460843309
+Delhi,"Nose, Sinus, etc ",Female,55,2012-2014,0-75+,Delhi,0.000002263278366
+Delhi,Larynx,Female,163,2012-2014,0-75+,Delhi,0.000006707534067
+Delhi,Lung etc.,Female,962,2012-2014,0-75+,Delhi,0.00003958679615
+Delhi,Other Thoracic Organs,Female,61,2012-2014,0-75+,Delhi,0.000002510181461
+Delhi,Bone,Female,341,2012-2014,0-75+,Delhi,0.00001403232587
+Delhi,Melanoma of Skin,Female,174,2012-2014,0-75+,Delhi,0.00000716018974
+Delhi,Other skin,Female,190,2012-2014,0-75+,Delhi,0.000007818597992
+Delhi,Mesothelioma,Female,4,2012-2014,0-75+,Delhi,0.000000164602063
+Delhi,Kaposi Sarcoma,Female,0,2012-2014,0-75+,Delhi,0
+Delhi,Conn. and Soft Tissue,Female,350,2012-2014,0-75+,Delhi,0.00001440268051
+Delhi,Breast,Female,8085,2012-2014,0-75+,Delhi,0.0003327019198
+Delhi,Vulva,Female,120,2012-2014,0-75+,Delhi,0.00000493806189
+Delhi,Vagina,Female,93,2012-2014,0-75+,Delhi,0.000003826997965
+Delhi,Cervix Uteri,Female,2913,2012-2014,0-75+,Delhi,0.0001198714524
+Delhi,Corpus Uteri,Female,1121,2012-2014,0-75+,Delhi,0.00004612972815
+Delhi,Uterus Unspecified,Female,86,2012-2014,0-75+,Delhi,0.000003538944354
+Delhi,Ovary etc,Female,2020,2012-2014,0-75+,Delhi,0.00008312404181
+Delhi,Other Female Genital ,Female,12,2012-2014,0-75+,Delhi,0.000000493806189
+Delhi,Placenta,Female,30,2012-2014,0-75+,Delhi,0.000001234515472
+Delhi,Kidney etc.,Female,254,2012-2014,0-75+,Delhi,0.000010452231
+Delhi,Renal Pelvis,Female,4,2012-2014,0-75+,Delhi,0.000000164602063
+Delhi,Ureter,Female,3,2012-2014,0-75+,Delhi,0.0000001234515472
+Delhi,Bladder,Female,274,2012-2014,0-75+,Delhi,0.00001127524131
+Delhi,Uns. Urinary Organ,Female,9,2012-2014,0-75+,Delhi,0.0000003703546417
+Delhi,Eye,Female,77,2012-2014,0-75+,Delhi,0.000003168589713
+Delhi,"Brain, Nervous System",Female,626,2012-2014,0-75+,Delhi,0.00002576022286
+Delhi,Thyroid,Female,495,2012-2014,0-75+,Delhi,0.0000203695053
+Delhi,Adrenal Gland,Female,40,2012-2014,0-75+,Delhi,0.00000164602063
+Delhi,Hodgkins Disease,Female,205,2012-2014,0-75+,Delhi,0.000008435855728
+Delhi,NHL,Female,788,2012-2014,0-75+,Delhi,0.00003242660641
+Delhi,Malignant Imn.Prol D,Female,0,2012-2014,0-75+,Delhi,0
+Delhi,Multiple Myeloma,Female,356,2012-2014,0-75+,Delhi,0.00001464958361
+Delhi,Lymphoid Leukaemia,Female,496,2012-2014,0-75+,Delhi,0.00002041065581
+Delhi,Myeloid Leukaemia,Female,468,2012-2014,0-75+,Delhi,0.00001925844137
+Delhi,Leukaemia Uns,Female,121,2012-2014,0-75+,Delhi,0.000004979212405
+Delhi,"CMD, O&U, LHM",Female,16,2012-2014,0-75+,Delhi,0.000000658408252
+Delhi,Other and Unspecified,Female,978,2012-2014,0-75+,Delhi,0.0000402452044

@@ -1,0 +1,107 @@
+City,Site of Cancer,Sex,Incident Cancer,Time-Frame,Cumulative Age Range,Fraction of Total Population,State
+Kollam District,Lip,Male,6,2012-2016,0-75+,0.0000009630163212,Kerala
+Kollam District,Tongue,Male,427,2012-2016,0-75+,0.00006853466153,Kerala
+Kollam District,Mouth,Male,523,2012-2016,0-75+,0.00008394292266,Kerala
+Kollam District,Salivary Gland,Male,55,2012-2016,0-75+,0.000008827649611,Kerala
+Kollam District,Tonsil,Male,34,2012-2016,0-75+,0.000005457092487,Kerala
+Kollam District,Oth. Oropharynx,Male,171,2012-2016,0-75+,0.00002744596515,Kerala
+Kollam District,Nasopharynx,Male,37,2012-2016,0-75+,0.000005938600647,Kerala
+Kollam District,Hypopharynx,Male,167,2012-2016,0-75+,0.00002680395427,Kerala
+Kollam District,Pharynx Unspecified,Male,11,2012-2016,0-75+,0.000001765529922,Kerala
+Kollam District,Oseophagus,Male,342,2012-2016,0-75+,0.00005489193031,Kerala
+Kollam District,Stomach,Male,470,2012-2016,0-75+,0.00007543627849,Kerala
+Kollam District,Small Intenstine,Male,37,2012-2016,0-75+,0.000005938600647,Kerala
+Kollam District,Colon,Male,313,2012-2016,0-75+,0.00005023735142,Kerala
+Kollam District,Rectum,Male,459,2012-2016,0-75+,0.00007367074857,Kerala
+Kollam District,Anus and Anal Canal,Male,11,2012-2016,0-75+,0.000001765529922,Kerala
+Kollam District,Liver,Male,481,2012-2016,0-75+,0.00007720180842,Kerala
+Kollam District,Gallbladder etc,Male,117,2012-2016,0-75+,0.00001877881826,Kerala
+Kollam District,Pancreas,Male,193,2012-2016,0-75+,0.000030977025,Kerala
+Kollam District,"Nose, Sinus, etc ",Male,44,2012-2016,0-75+,0.000007062119689,Kerala
+Kollam District,Larynx,Male,431,2012-2016,0-75+,0.00006917667241,Kerala
+Kollam District,Lung etc.,Male,1833,2012-2016,0-75+,0.0002942014861,Kerala
+Kollam District,Other Thoracic Organs,Male,25,2012-2016,0-75+,0.000004012568005,Kerala
+Kollam District,Bone,Male,65,2012-2016,0-75+,0.00001043267681,Kerala
+Kollam District,Melanoma of Skin,Male,34,2012-2016,0-75+,0.000005457092487,Kerala
+Kollam District,Other Skin,Male,134,2012-2016,0-75+,0.00002150736451,Kerala
+Kollam District,Mesothelioma,Male,0,2012-2016,0-75+,0,Kerala
+Kollam District,Kaposi Sarcoma,Male,0,2012-2016,0-75+,0,Kerala
+Kollam District,Conn. and Soft Tissue,Male,110,2012-2016,0-75+,0.00001765529922,Kerala
+Kollam District,Breast,Male,31,2012-2016,0-75+,0.000004975584326,Kerala
+Kollam District,Penis,Male,54,2012-2016,0-75+,0.000008667146891,Kerala
+Kollam District,Prostate,Male,560,2012-2016,0-75+,0.00008988152331,Kerala
+Kollam District,Testis,Male,40,2012-2016,0-75+,0.000006420108808,Kerala
+Kollam District,Other Male Genital,Male,0,2012-2016,0-75+,0,Kerala
+Kollam District,Kidney etc.,Male,177,2012-2016,0-75+,0.00002840898148,Kerala
+Kollam District,Renal Pelvis,Male,2,2012-2016,0-75+,0.0000003210054404,Kerala
+Kollam District,Ureter,Male,3,2012-2016,0-75+,0.0000004815081606,Kerala
+Kollam District,Bladder,Male,305,2012-2016,0-75+,0.00004895332966,Kerala
+Kollam District,Uns. Urinary Organ,Male,1,2012-2016,0-75+,0.0000001605027202,Kerala
+Kollam District,Eye,Male,10,2012-2016,0-75+,0.000001605027202,Kerala
+Kollam District,"Brain, Nervous System",Male,228,2012-2016,0-75+,0.00003659462021,Kerala
+Kollam District,Thyroid,Male,246,2012-2016,0-75+,0.00003948366917,Kerala
+Kollam District,Adrenal Gland,Male,4,2012-2016,0-75+,0.0000006420108808,Kerala
+Kollam District,Hodgkins Disease,Male,76,2012-2016,0-75+,0.00001219820674,Kerala
+Kollam District,NHL,Male,353,2012-2016,0-75+,0.00005665746023,Kerala
+Kollam District,Malignant Imn.Prol D,Male,2,2012-2016,0-75+,0.0000003210054404,Kerala
+Kollam District,Multiple Myeloma,Male,268,2012-2016,0-75+,0.00004301472901,Kerala
+Kollam District,Lymphoid Leukaemia,Male,112,2012-2016,0-75+,0.00001797630466,Kerala
+Kollam District,Myeloid Leukaemia,Male,190,2012-2016,0-75+,0.00003049551684,Kerala
+Kollam District,Leukaemia Uns,Male,32,2012-2016,0-75+,0.000005136087046,Kerala
+Kollam District,"CMD, O&U, LHM",Male,8,2012-2016,0-75+,0.000001284021762,Kerala
+Kollam District,Other and Unspecified,Male,698,2012-2016,0-75+,0.0001120308987,Kerala
+Kollam District,Lip,Female,22,2012-2016,0-75+,0.000003128345196,Kerala
+Kollam District,Tongue,Female,225,2012-2016,0-75+,0.00003199443951,Kerala
+Kollam District,Mouth,Female,366,2012-2016,0-75+,0.00005204428827,Kerala
+Kollam District,Salivary Gland,Female,61,2012-2016,0-75+,0.000008674048045,Kerala
+Kollam District,Tonsil,Female,4,2012-2016,0-75+,0.0000005687900357,Kerala
+Kollam District,Oth. Oropharynx,Female,8,2012-2016,0-75+,0.000001137580071,Kerala
+Kollam District,Nasopharynx,Female,15,2012-2016,0-75+,0.000002132962634,Kerala
+Kollam District,Hypopharynx,Female,15,2012-2016,0-75+,0.000002132962634,Kerala
+Kollam District,Pharynx Unspecified,Female,3,2012-2016,0-75+,0.0000004265925268,Kerala
+Kollam District,Oesophagus,Female,142,2012-2016,0-75+,0.00002019204627,Kerala
+Kollam District,Stomach,Female,186,2012-2016,0-75+,0.00002644873666,Kerala
+Kollam District,Small Intenstine,Female,26,2012-2016,0-75+,0.000003697135232,Kerala
+Kollam District,Colon,Female,224,2012-2016,0-75+,0.000031852242,Kerala
+Kollam District,Rectum,Female,374,2012-2016,0-75+,0.00005318186834,Kerala
+Kollam District,Anus and Anal Canal,Female,10,2012-2016,0-75+,0.000001421975089,Kerala
+Kollam District,Liver,Female,120,2012-2016,0-75+,0.00001706370107,Kerala
+Kollam District,Gallbladder etc,Female,97,2012-2016,0-75+,0.00001379315837,Kerala
+Kollam District,Pancreas,Female,114,2012-2016,0-75+,0.00001621051602,Kerala
+Kollam District,"Nose, Sinus, etc ",Female,14,2012-2016,0-75+,0.000001990765125,Kerala
+Kollam District,Larynx,Female,20,2012-2016,0-75+,0.000002843950179,Kerala
+Kollam District,Lung etc.,Female,359,2012-2016,0-75+,0.0000510489057,Kerala
+Kollam District,Other Thoracic Organs,Female,9,2012-2016,0-75+,0.00000127977758,Kerala
+Kollam District,Bone,Female,52,2012-2016,0-75+,0.000007394270464,Kerala
+Kollam District,Melanoma of Skin,Female,31,2012-2016,0-75+,0.000004408122777,Kerala
+Kollam District,Other skin,Female,135,2012-2016,0-75+,0.00001919666371,Kerala
+Kollam District,Mesothelioma,Female,1,2012-2016,0-75+,0.0000001421975089,Kerala
+Kollam District,Kaposi Sarcoma,Female,0,2012-2016,0-75+,0,Kerala
+Kollam District,Conn. and Soft Tissue,Female,92,2012-2016,0-75+,0.00001308217082,Kerala
+Kollam District,Breast,Female,2833,2012-2016,0-75+,0.0004028455428,Kerala
+Kollam District,Vulva,Female,6,2012-2016,0-75+,0.0000008531850536,Kerala
+Kollam District,Vagina,Female,15,2012-2016,0-75+,0.000002132962634,Kerala
+Kollam District,Cervix Uteri,Female,630,2012-2016,0-75+,0.00008958443062,Kerala
+Kollam District,Corpus Uteri,Female,306,2012-2016,0-75+,0.00004351243773,Kerala
+Kollam District,Uterus Unspecified,Female,28,2012-2016,0-75+,0.00000398153025,Kerala
+Kollam District,Ovary etc,Female,503,2012-2016,0-75+,0.00007152534699,Kerala
+Kollam District,Other Female Genital ,Female,6,2012-2016,0-75+,0.0000008531850536,Kerala
+Kollam District,Placenta,Female,0,2012-2016,0-75+,0,Kerala
+Kollam District,Kidney etc.,Female,52,2012-2016,0-75+,0.000007394270464,Kerala
+Kollam District,Renal Pelvis,Female,0,2012-2016,0-75+,0,Kerala
+Kollam District,Ureter,Female,2,2012-2016,0-75+,0.0000002843950179,Kerala
+Kollam District,Bladder,Female,51,2012-2016,0-75+,0.000007252072955,Kerala
+Kollam District,Uns. Urinary Organ,Female,3,2012-2016,0-75+,0.0000004265925268,Kerala
+Kollam District,Eye,Female,11,2012-2016,0-75+,0.000001564172598,Kerala
+Kollam District,"Brain, Nervous System",Female,139,2012-2016,0-75+,0.00001976545374,Kerala
+Kollam District,Thyroid,Female,1090,2012-2016,0-75+,0.0001549952847,Kerala
+Kollam District,Adrenal Gland,Female,6,2012-2016,0-75+,0.0000008531850536,Kerala
+Kollam District,Hodgkins Disease,Female,45,2012-2016,0-75+,0.000006398887902,Kerala
+Kollam District,NHL,Female,249,2012-2016,0-75+,0.00003540717972,Kerala
+Kollam District,Malignant Imn.Prol D,Female,3,2012-2016,0-75+,0.0000004265925268,Kerala
+Kollam District,Multiple Myeloma,Female,246,2012-2016,0-75+,0.0000349805872,Kerala
+Kollam District,Lymphoid Leukaemia,Female,79,2012-2016,0-75+,0.00001123360321,Kerala
+Kollam District,Myeloid Leukaemia,Female,164,2012-2016,0-75+,0.00002332039146,Kerala
+Kollam District,Leukaemia Uns,Female,25,2012-2016,0-75+,0.000003554937723,Kerala
+Kollam District,"CMD, O&U, LHM",Female,4,2012-2016,0-75+,0.0000005687900357,Kerala
+Kollam District,Other and Unspecified,Female,559,2012-2016,0-75+,0.00007948840749,Kerala

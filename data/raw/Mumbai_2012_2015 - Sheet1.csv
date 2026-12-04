@@ -1,0 +1,107 @@
+City,Site of Cancer,Sex,Number of Incident Cancer,Time-Frame,Cumulative Age Range,State,Fraction of Total Population (Male and Female Segregated)
+Mumbai,Lip,Male,113,2012-2015,0-75+,Maharashtra,0.000004189292864
+Mumbai,Tongue,Male,1362,2012-2015,0-75+,Maharashtra,0.0000504939547
+Mumbai,Mouth,Male,2510,2012-2015,0-75+,Maharashtra,0.00009305420433
+Mumbai,Salivary Gland,Male,122,2012-2015,0-75+,Maharashtra,0.000004522953358
+Mumbai,Tonsil,Male,173,2012-2015,0-75+,Maharashtra,0.000006413696155
+Mumbai,Oth. Oropharynx,Male,167,2012-2015,0-75+,Maharashtra,0.000006191255826
+Mumbai,Nasopharynx,Male,113,2012-2015,0-75+,Maharashtra,0.000004189292864
+Mumbai,Hypopharynx,Male,522,2012-2015,0-75+,Maharashtra,0.00001935230863
+Mumbai,Pharynx Unspecified,Male,145,2012-2015,0-75+,Maharashtra,0.000005375641286
+Mumbai,Oseophagus,Male,948,2012-2015,0-75+,Maharashtra,0.000035145572
+Mumbai,Stomach,Male,1138,2012-2015,0-75+,Maharashtra,0.00004218951575
+Mumbai,Small Intenstine,Male,96,2012-2015,0-75+,Maharashtra,0.000003559045265
+Mumbai,Colon,Male,933,2012-2015,0-75+,Maharashtra,0.00003458947117
+Mumbai,Rectum,Male,778,2012-2015,0-75+,Maharashtra,0.000028843096
+Mumbai,Anus and Anal Canal,Male,112,2012-2015,0-75+,Maharashtra,0.000004152219476
+Mumbai,Liver,Male,1559,2012-2015,0-75+,Maharashtra,0.00005779741217
+Mumbai,Gallbladder etc,Male,489,2012-2015,0-75+,Maharashtra,0.00001812888682
+Mumbai,Pancreas,Male,734,2012-2015,0-75+,Maharashtra,0.00002721186692
+Mumbai,"Nose, Sinus, etc ",Male,136,2012-2015,0-75+,Maharashtra,0.000005041980793
+Mumbai,Larynx,Male,960,2012-2015,0-75+,Maharashtra,0.00003559045265
+Mumbai,Lung etc.,Male,2554,2012-2015,0-75+,Maharashtra,0.00009468543341
+Mumbai,Other Thoracic Organs,Male,41,2012-2015,0-75+,Maharashtra,0.000001520008915
+Mumbai,Bone,Male,297,2012-2015,0-75+,Maharashtra,0.00001101079629
+Mumbai,Melanoma of Skin,Male,57,2012-2015,0-75+,Maharashtra,0.000002113183126
+Mumbai,Other Skin,Male,333,2012-2015,0-75+,Maharashtra,0.00001234543826
+Mumbai,Mesothelioma,Male,1,2012-2015,0-75+,Maharashtra,0.00000003707338818
+Mumbai,Kaposi Sarcoma,Male,2,2012-2015,0-75+,Maharashtra,0.00000007414677636
+Mumbai,Conn. and Soft Tissue,Male,309,2012-2015,0-75+,Maharashtra,0.00001145567695
+Mumbai,Breast,Male,205,2012-2015,0-75+,Maharashtra,0.000007600044577
+Mumbai,Penis,Male,175,2012-2015,0-75+,Maharashtra,0.000006487842932
+Mumbai,Prostate,Male,2148,2012-2015,0-75+,Maharashtra,0.00007963363781
+Mumbai,Testis,Male,202,2012-2015,0-75+,Maharashtra,0.000007488824412
+Mumbai,Other Male Genital,Male,14,2012-2015,0-75+,Maharashtra,0.0000005190274345
+Mumbai,Kidney etc.,Male,626,2012-2015,0-75+,Maharashtra,0.000023207941
+Mumbai,Renal Pelvis,Male,4,2012-2015,0-75+,Maharashtra,0.0000001482935527
+Mumbai,Ureter,Male,5,2012-2015,0-75+,Maharashtra,0.0000001853669409
+Mumbai,Bladder,Male,886,2012-2015,0-75+,Maharashtra,0.00003284702193
+Mumbai,Uns. Urinary Organ,Male,6,2012-2015,0-75+,Maharashtra,0.0000002224403291
+Mumbai,Eye,Male,28,2012-2015,0-75+,Maharashtra,0.000001038054869
+Mumbai,"Brain, Nervous System",Male,887,2012-2015,0-75+,Maharashtra,0.00003288409532
+Mumbai,Thyroid,Male,233,2012-2015,0-75+,Maharashtra,0.000008638099446
+Mumbai,Adrenal Gland,Male,25,2012-2015,0-75+,Maharashtra,0.0000009268347045
+Mumbai,Hodgkins Disease,Male,273,2012-2015,0-75+,Maharashtra,0.00001012103497
+Mumbai,NHL,Male,1098,2012-2015,0-75+,Maharashtra,0.00004070658022
+Mumbai,Malignant Imn.Prol D,Male,1,2012-2015,0-75+,Maharashtra,0.00000003707338818
+Mumbai,Multiple Myeloma,Male,354,2012-2015,0-75+,Maharashtra,0.00001312397942
+Mumbai,Lymphoid Leukaemia,Male,461,2012-2015,0-75+,Maharashtra,0.00001709083195
+Mumbai,Myeloid Leukaemia,Male,491,2012-2015,0-75+,Maharashtra,0.0000182030336
+Mumbai,Leukaemia Uns,Male,215,2012-2015,0-75+,Maharashtra,0.000007970778459
+Mumbai,"CMD, O&U, LHM",Male,4,2012-2015,0-75+,Maharashtra,0.0000001482935527
+Mumbai,Other and Unspecified,Male,1211,2012-2015,0-75+,Maharashtra,0.00004489587309
+Mumbai,Lip,Female,58,2012-2015,0-75+,Maharashtra,0.000002484843526
+Mumbai,Tongue,Female,500,2012-2015,0-75+,Maharashtra,0.00002142106488
+Mumbai,Mouth,Female,918,2012-2015,0-75+,Maharashtra,0.00003932907511
+Mumbai,Salivary Gland,Female,69,2012-2015,0-75+,Maharashtra,0.000002956106953
+Mumbai,Tonsil,Female,41,2012-2015,0-75+,Maharashtra,0.00000175652732
+Mumbai,Oth. Oropharynx,Female,51,2012-2015,0-75+,Maharashtra,0.000002184948617
+Mumbai,Nasopharynx,Female,41,2012-2015,0-75+,Maharashtra,0.00000175652732
+Mumbai,Hypopharynx,Female,169,2012-2015,0-75+,Maharashtra,0.000007240319928
+Mumbai,Pharynx Unspecified,Female,54,2012-2015,0-75+,Maharashtra,0.000002313475007
+Mumbai,Oesophagus,Female,742,2012-2015,0-75+,Maharashtra,0.00003178886028
+Mumbai,Stomach,Female,673,2012-2015,0-75+,Maharashtra,0.00002883275332
+Mumbai,Small Intenstine,Female,84,2012-2015,0-75+,Maharashtra,0.000003598738899
+Mumbai,Colon,Female,794,2012-2015,0-75+,Maharashtra,0.00003401665102
+Mumbai,Rectum,Female,548,2012-2015,0-75+,Maharashtra,0.0000234774871
+Mumbai,Anus and Anal Canal,Female,66,2012-2015,0-75+,Maharashtra,0.000002827580564
+Mumbai,Liver,Female,777,2012-2015,0-75+,Maharashtra,0.00003328833482
+Mumbai,Gallbladder etc,Female,816,2012-2015,0-75+,Maharashtra,0.00003495917788
+Mumbai,Pancreas,Female,519,2012-2015,0-75+,Maharashtra,0.00002223506534
+Mumbai,"Nose, Sinus, etc ",Female,65,2012-2015,0-75+,Maharashtra,0.000002784738434
+Mumbai,Larynx,Female,147,2012-2015,0-75+,Maharashtra,0.000006297793073
+Mumbai,Lung etc.,Female,1390,2012-2015,0-75+,Maharashtra,0.00005955056035
+Mumbai,Other Thoracic Organs,Female,22,2012-2015,0-75+,Maharashtra,0.0000009425268545
+Mumbai,Bone,Female,221,2012-2015,0-75+,Maharashtra,0.000009468110675
+Mumbai,Melanoma of Skin,Female,36,2012-2015,0-75+,Maharashtra,0.000001542316671
+Mumbai,Other skin,Female,261,2012-2015,0-75+,Maharashtra,0.00001118179586
+Mumbai,Mesothelioma,Female,0,2012-2015,0-75+,Maharashtra,0
+Mumbai,Kaposi Sarcoma,Female,0,2012-2015,0-75+,Maharashtra,0
+Mumbai,Conn. and Soft Tissue,Female,275,2012-2015,0-75+,Maharashtra,0.00001178158568
+Mumbai,Breast,Female,8226,2012-2015,0-75+,Maharashtra,0.0003524193593
+Mumbai,Vulva,Female,72,2012-2015,0-75+,Maharashtra,0.000003084633342
+Mumbai,Vagina,Female,135,2012-2015,0-75+,Maharashtra,0.000005783687516
+Mumbai,Cervix Uteri,Female,1985,2012-2015,0-75+,Maharashtra,0.00008504162756
+Mumbai,Corpus Uteri,Female,1019,2012-2015,0-75+,Maharashtra,0.00004365613022
+Mumbai,Uterus Unspecified,Female,156,2012-2015,0-75+,Maharashtra,0.000006683372241
+Mumbai,Ovary etc,Female,1736,2012-2015,0-75+,Maharashtra,0.00007437393725
+Mumbai,Other Female Genital ,Female,30,2012-2015,0-75+,Maharashtra,0.000001285263893
+Mumbai,Placenta,Female,17,2012-2015,0-75+,Maharashtra,0.0000007283162058
+Mumbai,Kidney etc.,Female,271,2012-2015,0-75+,Maharashtra,0.00001161021716
+Mumbai,Renal Pelvis,Female,0,2012-2015,0-75+,Maharashtra,0
+Mumbai,Ureter,Female,4,2012-2015,0-75+,Maharashtra,0.000000171368519
+Mumbai,Bladder,Female,261,2012-2015,0-75+,Maharashtra,0.00001118179586
+Mumbai,Uns. Urinary Organ,Female,3,2012-2015,0-75+,Maharashtra,0.0000001285263893
+Mumbai,Eye,Female,21,2012-2015,0-75+,Maharashtra,0.0000008996847248
+Mumbai,"Brain, Nervous System",Female,572,2012-2015,0-75+,Maharashtra,0.00002450569822
+Mumbai,Thyroid,Female,606,2012-2015,0-75+,Maharashtra,0.00002596233063
+Mumbai,Adrenal Gland,Female,16,2012-2015,0-75+,Maharashtra,0.000000685474076
+Mumbai,Hodgkins Disease,Female,176,2012-2015,0-75+,Maharashtra,0.000007540214836
+Mumbai,NHL,Female,750,2012-2015,0-75+,Maharashtra,0.00003213159731
+Mumbai,Malignant Imn.Prol D,Female,1,2012-2015,0-75+,Maharashtra,0.00000004284212975
+Mumbai,Multiple Myeloma,Female,269,2012-2015,0-75+,Maharashtra,0.0000115245329
+Mumbai,Lymphoid Leukaemia,Female,233,2012-2015,0-75+,Maharashtra,0.000009982216232
+Mumbai,Myeloid Leukaemia,Female,376,2012-2015,0-75+,Maharashtra,0.00001610864079
+Mumbai,Leukaemia Uns,Female,176,2012-2015,0-75+,Maharashtra,0.000007540214836
+Mumbai,"CMD, O&U, LHM",Female,2,2012-2015,0-75+,Maharashtra,0.0000000856842595
+Mumbai,Other and Unspecified,Female,1008,2012-2015,0-75+,Maharashtra,0.00004318486679

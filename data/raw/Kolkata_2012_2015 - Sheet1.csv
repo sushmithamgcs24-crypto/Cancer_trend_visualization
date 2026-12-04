@@ -1,0 +1,107 @@
+City,Site of Cancer,Sex,Number of Incident Cancer,Time-Frame,Cumulative Age Range,State,Fraction of Total Population (Male and Female Segregated)
+Kolkata,Lip,Male,26,2012-2015,0-75+,West Bengal,0.0000028044603
+Kolkata,Tongue,Male,507,2012-2015,0-75+,West Bengal,0.00005468697585
+Kolkata,Mouth,Male,682,2012-2015,0-75+,West Bengal,0.00007356315094
+Kolkata,Salivary Gland,Male,78,2012-2015,0-75+,West Bengal,0.0000084133809
+Kolkata,Tonsil,Male,67,2012-2015,0-75+,West Bengal,0.000007226878465
+Kolkata,Oth. Oropharynx,Male,41,2012-2015,0-75+,West Bengal,0.000004422418165
+Kolkata,Nasopharynx,Male,44,2012-2015,0-75+,West Bengal,0.000004746009738
+Kolkata,Hypopharynx,Male,184,2012-2015,0-75+,West Bengal,0.00001984694982
+Kolkata,Pharynx Unspecified,Male,54,2012-2015,0-75+,West Bengal,0.000005824648315
+Kolkata,Oseophagus,Male,317,2012-2015,0-75+,West Bengal,0.00003419284289
+Kolkata,Stomach,Male,469,2012-2015,0-75+,West Bengal,0.00005058814926
+Kolkata,Small Intenstine,Male,33,2012-2015,0-75+,West Bengal,0.000003559507304
+Kolkata,Colon,Male,351,2012-2015,0-75+,West Bengal,0.00003786021405
+Kolkata,Rectum,Male,230,2012-2015,0-75+,West Bengal,0.00002480868727
+Kolkata,Anus and Anal Canal,Male,45,2012-2015,0-75+,West Bengal,0.000004853873596
+Kolkata,Liver,Male,361,2012-2015,0-75+,West Bengal,0.00003893885263
+Kolkata,Gallbladder etc,Male,350,2012-2015,0-75+,West Bengal,0.00003775235019
+Kolkata,Pancreas,Male,243,2012-2015,0-75+,West Bengal,0.00002621091742
+Kolkata,"Nose, Sinus, etc ",Male,43,2012-2015,0-75+,West Bengal,0.000004638145881
+Kolkata,Larynx,Male,481,2012-2015,0-75+,West Bengal,0.00005188251555
+Kolkata,Lung etc.,Male,2040,2012-2015,0-75+,West Bengal,0.0002200422697
+Kolkata,Other Thoracic Organs,Male,36,2012-2015,0-75+,West Bengal,0.000003883098877
+Kolkata,Bone,Male,123,2012-2015,0-75+,West Bengal,0.0000132672545
+Kolkata,Melanoma of Skin,Male,27,2012-2015,0-75+,West Bengal,0.000002912324158
+Kolkata,Other Skin,Male,140,2012-2015,0-75+,West Bengal,0.00001510094008
+Kolkata,Mesothelioma,Male,0,2012-2015,0-75+,West Bengal,0
+Kolkata,Kaposi Sarcoma,Male,0,2012-2015,0-75+,West Bengal,0
+Kolkata,Conn. and Soft Tissue,Male,111,2012-2015,0-75+,West Bengal,0.0000119728882
+Kolkata,Breast,Male,91,2012-2015,0-75+,West Bengal,0.00000981561105
+Kolkata,Penis,Male,78,2012-2015,0-75+,West Bengal,0.0000084133809
+Kolkata,Prostate,Male,698,2012-2015,0-75+,West Bengal,0.00007528897267
+Kolkata,Testis,Male,53,2012-2015,0-75+,West Bengal,0.000005716784458
+Kolkata,Other Male Genital,Male,0,2012-2015,0-75+,West Bengal,0
+Kolkata,Kidney etc.,Male,181,2012-2015,0-75+,West Bengal,0.00001952335824
+Kolkata,Renal Pelvis,Male,1,2012-2015,0-75+,West Bengal,0.0000001078638577
+Kolkata,Ureter,Male,1,2012-2015,0-75+,West Bengal,0.0000001078638577
+Kolkata,Bladder,Male,424,2012-2015,0-75+,West Bengal,0.00004573427566
+Kolkata,Uns. Urinary Organ,Male,4,2012-2015,0-75+,West Bengal,0.0000004314554308
+Kolkata,Eye,Male,15,2012-2015,0-75+,West Bengal,0.000001617957865
+Kolkata,"Brain, Nervous System",Male,164,2012-2015,0-75+,West Bengal,0.00001768967266
+Kolkata,Thyroid,Male,78,2012-2015,0-75+,West Bengal,0.0000084133809
+Kolkata,Adrenal Gland,Male,2,2012-2015,0-75+,West Bengal,0.0000002157277154
+Kolkata,Hodgkins Disease,Male,103,2012-2015,0-75+,West Bengal,0.00001110997734
+Kolkata,NHL,Male,277,2012-2015,0-75+,West Bengal,0.00002987828858
+Kolkata,Malignant Imn.Prol D,Male,0,2012-2015,0-75+,West Bengal,0
+Kolkata,Multiple Myeloma,Male,120,2012-2015,0-75+,West Bengal,0.00001294366292
+Kolkata,Lymphoid Leukaemia,Male,78,2012-2015,0-75+,West Bengal,0.0000084133809
+Kolkata,Myeloid Leukaemia,Male,144,2012-2015,0-75+,West Bengal,0.00001553239551
+Kolkata,Leukaemia Uns,Male,38,2012-2015,0-75+,West Bengal,0.000004098826592
+Kolkata,"CMD, O&U, LHM",Male,0,2012-2015,0-75+,West Bengal,0
+Kolkata,Other and Unspecified,Male,553,2012-2015,0-75+,West Bengal,0.0000596487133
+Kolkata,Lip,Female,13,2012-2015,0-75+,West Bengal,0.000001505087253
+Kolkata,Tongue,Female,195,2012-2015,0-75+,West Bengal,0.00002257630879
+Kolkata,Mouth,Female,267,2012-2015,0-75+,West Bengal,0.00003091217665
+Kolkata,Salivary Gland,Female,32,2012-2015,0-75+,West Bengal,0.000003704830161
+Kolkata,Tonsil,Female,24,2012-2015,0-75+,West Bengal,0.000002778622621
+Kolkata,Oth. Oropharynx,Female,12,2012-2015,0-75+,West Bengal,0.00000138931131
+Kolkata,Nasopharynx,Female,20,2012-2015,0-75+,West Bengal,0.00000231551885
+Kolkata,Hypopharynx,Female,23,2012-2015,0-75+,West Bengal,0.000002662846678
+Kolkata,Pharynx Unspecified,Female,16,2012-2015,0-75+,West Bengal,0.00000185241508
+Kolkata,Oesophagus,Female,148,2012-2015,0-75+,West Bengal,0.00001713483949
+Kolkata,Stomach,Female,246,2012-2015,0-75+,West Bengal,0.00002848088186
+Kolkata,Small Intenstine,Female,9,2012-2015,0-75+,West Bengal,0.000001041983483
+Kolkata,Colon,Female,227,2012-2015,0-75+,West Bengal,0.00002628113895
+Kolkata,Rectum,Female,174,2012-2015,0-75+,West Bengal,0.000020145014
+Kolkata,Anus and Anal Canal,Female,31,2012-2015,0-75+,West Bengal,0.000003589054218
+Kolkata,Liver,Female,195,2012-2015,0-75+,West Bengal,0.00002257630879
+Kolkata,Gallbladder etc,Female,664,2012-2015,0-75+,West Bengal,0.00007687522584
+Kolkata,Pancreas,Female,174,2012-2015,0-75+,West Bengal,0.000020145014
+Kolkata,"Nose, Sinus, etc ",Female,14,2012-2015,0-75+,West Bengal,0.000001620863195
+Kolkata,Larynx,Female,64,2012-2015,0-75+,West Bengal,0.000007409660321
+Kolkata,Lung etc.,Female,602,2012-2015,0-75+,West Bengal,0.0000696971174
+Kolkata,Other Thoracic Organs,Female,38,2012-2015,0-75+,West Bengal,0.000004399485816
+Kolkata,Bone,Female,78,2012-2015,0-75+,West Bengal,0.000009030523517
+Kolkata,Melanoma of Skin,Female,21,2012-2015,0-75+,West Bengal,0.000002431294793
+Kolkata,Other skin,Female,96,2012-2015,0-75+,West Bengal,0.00001111449048
+Kolkata,Mesothelioma,Female,0,2012-2015,0-75+,West Bengal,0
+Kolkata,Kaposi Sarcoma,Female,0,2012-2015,0-75+,West Bengal,0
+Kolkata,Conn. and Soft Tissue,Female,79,2012-2015,0-75+,West Bengal,0.000009146299459
+Kolkata,Breast,Female,2271,2012-2015,0-75+,West Bengal,0.0002629271655
+Kolkata,Vulva,Female,36,2012-2015,0-75+,West Bengal,0.000004167933931
+Kolkata,Vagina,Female,60,2012-2015,0-75+,West Bengal,0.000006946556551
+Kolkata,Cervix Uteri,Female,902,2012-2015,0-75+,West Bengal,0.0001044299002
+Kolkata,Corpus Uteri,Female,325,2012-2015,0-75+,West Bengal,0.00003762718132
+Kolkata,Uterus Unspecified,Female,80,2012-2015,0-75+,West Bengal,0.000009262075402
+Kolkata,Ovary etc,Female,697,2012-2015,0-75+,West Bengal,0.00008069583194
+Kolkata,Other Female Genital ,Female,4,2012-2015,0-75+,West Bengal,0.0000004631037701
+Kolkata,Placenta,Female,5,2012-2015,0-75+,West Bengal,0.0000005788797126
+Kolkata,Kidney etc.,Female,94,2012-2015,0-75+,West Bengal,0.0000108829386
+Kolkata,Renal Pelvis,Female,0,2012-2015,0-75+,West Bengal,0
+Kolkata,Ureter,Female,2,2012-2015,0-75+,West Bengal,0.000000231551885
+Kolkata,Bladder,Female,72,2012-2015,0-75+,West Bengal,0.000008335867862
+Kolkata,Uns. Urinary Organ,Female,5,2012-2015,0-75+,West Bengal,0.0000005788797126
+Kolkata,Eye,Female,10,2012-2015,0-75+,West Bengal,0.000001157759425
+Kolkata,"Brain, Nervous System",Female,111,2012-2015,0-75+,West Bengal,0.00001285112962
+Kolkata,Thyroid,Female,193,2012-2015,0-75+,West Bengal,0.00002234475691
+Kolkata,Adrenal Gland,Female,4,2012-2015,0-75+,West Bengal,0.0000004631037701
+Kolkata,Hodgkins Disease,Female,51,2012-2015,0-75+,West Bengal,0.000005904573069
+Kolkata,NHL,Female,157,2012-2015,0-75+,West Bengal,0.00001817682298
+Kolkata,Malignant Imn.Prol D,Female,0,2012-2015,0-75+,West Bengal,0
+Kolkata,Multiple Myeloma,Female,79,2012-2015,0-75+,West Bengal,0.000009146299459
+Kolkata,Lymphoid Leukaemia,Female,62,2012-2015,0-75+,West Bengal,0.000007178108436
+Kolkata,Myeloid Leukaemia,Female,86,2012-2015,0-75+,West Bengal,0.000009956731057
+Kolkata,Leukaemia Uns,Female,27,2012-2015,0-75+,West Bengal,0.000003125950448
+Kolkata,"CMD, O&U, LHM",Female,0,2012-2015,0-75+,West Bengal,0
+Kolkata,Other and Unspecified,Female,356,2012-2015,0-75+,West Bengal,0.00004121623554

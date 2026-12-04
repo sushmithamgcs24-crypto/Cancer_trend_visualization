@@ -1,0 +1,14 @@
+,values_set_to_missing
+latitude,0
+longitude,0
+temperature_celsius,1
+humidity,0
+cloud,0
+pressure_mb,5
+wind_kph,1
+precip_mm,0
+uv_index,0
+visibility_km,0
+air_quality_PM2.5,10
+air_quality_PM10,274
+air_quality_Ozone,0

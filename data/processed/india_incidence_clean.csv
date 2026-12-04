@@ -1,0 +1,849 @@
+city,state,sex,site,cases,time_frame,age_range,start_year,end_year,rate_per_100k,is_residual
+Chennai,Tamil Nadu,Male,Lip,56,2012-2016,0-75+,2012,2016,0.471377932,False
+Chennai,Tamil Nadu,Male,Tongue,1010,2012-2016,0-75+,2012,2016,8.501637702,False
+Chennai,Tamil Nadu,Male,Mouth,1242,2012-2016,0-75+,2012,2016,10.45448913,False
+Chennai,Tamil Nadu,Male,Salivary Gland,85,2012-2016,0-75+,2012,2016,0.715484361,False
+Chennai,Tamil Nadu,Male,Tonsil,122,2012-2016,0-75+,2012,2016,1.026930495,False
+Chennai,Tamil Nadu,Male,Oth. Oropharynx,209,2012-2016,0-75+,2012,2016,1.759249782,False
+Chennai,Tamil Nadu,Male,Nasopharynx,69,2012-2016,0-75+,2012,2016,0.5808049519,False
+Chennai,Tamil Nadu,Male,Hypopharynx,403,2012-2016,0-75+,2012,2016,3.392237618,False
+Chennai,Tamil Nadu,Male,Pharynx Unspecified,88,2012-2016,0-75+,2012,2016,0.7407367502,False
+Chennai,Tamil Nadu,Male,Oesophagus,534,2012-2016,0-75+,2012,2016,4.49492528,False
+Chennai,Tamil Nadu,Male,Stomach,1265,2012-2016,0-75+,2012,2016,10.64809078,False
+Chennai,Tamil Nadu,Male,Small Intestine,54,2012-2016,0-75+,2012,2016,0.4545430058,False
+Chennai,Tamil Nadu,Male,Colon,508,2012-2016,0-75+,2012,2016,4.276071239999999,False
+Chennai,Tamil Nadu,Male,Rectum,543,2012-2016,0-75+,2012,2016,4.5706824479999995,False
+Chennai,Tamil Nadu,Male,Anus and Anal Canal,64,2012-2016,0-75+,2012,2016,0.5387176365,False
+Chennai,Tamil Nadu,Male,Liver,556,2012-2016,0-75+,2012,2016,4.680109466999999,False
+Chennai,Tamil Nadu,Male,Gallbladder etc,199,2012-2016,0-75+,2012,2016,1.675075151,False
+Chennai,Tamil Nadu,Male,Pancreas,255,2012-2016,0-75+,2012,2016,2.146453083,False
+Chennai,Tamil Nadu,Male,"Nose, Sinus, etc",70,2012-2016,0-75+,2012,2016,0.5892224149999999,False
+Chennai,Tamil Nadu,Male,Larynx,558,2012-2016,0-75+,2012,2016,4.696944394,False
+Chennai,Tamil Nadu,Male,Lung etc.,1397,2012-2016,0-75+,2012,2016,11.75919591,False
+Chennai,Tamil Nadu,Male,Other Thoracic Organs,29,2012-2016,0-75+,2012,2016,0.2441064291,False
+Chennai,Tamil Nadu,Male,Bone,135,2012-2016,0-75+,2012,2016,1.136357515,False
+Chennai,Tamil Nadu,Male,Melanoma of Skin,44,2012-2016,0-75+,2012,2016,0.3703683751,False
+Chennai,Tamil Nadu,Male,Other Skin,179,2012-2016,0-75+,2012,2016,1.50672589,False
+Chennai,Tamil Nadu,Male,Mesothelioma,15,2012-2016,0-75+,2012,2016,0.1262619461,False
+Chennai,Tamil Nadu,Male,Kaposi Sarcoma,1,2012-2016,0-75+,2012,2016,0.008417463071000001,False
+Chennai,Tamil Nadu,Male,Conn. and Soft Tissue,160,2012-2016,0-75+,2012,2016,1.346794091,False
+Chennai,Tamil Nadu,Male,Breast,77,2012-2016,0-75+,2012,2016,0.6481446565,False
+Chennai,Tamil Nadu,Male,Penis,142,2012-2016,0-75+,2012,2016,1.1952797560000001,False
+Chennai,Tamil Nadu,Male,Prostate,901,2012-2016,0-75+,2012,2016,7.584134227,False
+Chennai,Tamil Nadu,Male,Testis,68,2012-2016,0-75+,2012,2016,0.5723874888,False
+Chennai,Tamil Nadu,Male,Other Male Genital,3,2012-2016,0-75+,2012,2016,0.02525238921,False
+Chennai,Tamil Nadu,Male,Kidney etc.,227,2012-2016,0-75+,2012,2016,1.9107641169999998,False
+Chennai,Tamil Nadu,Male,Renal Pelvis,0,2012-2016,0-75+,2012,2016,0.0,False
+Chennai,Tamil Nadu,Male,Ureter,11,2012-2016,0-75+,2012,2016,0.09259209378,False
+Chennai,Tamil Nadu,Male,Bladder,380,2012-2016,0-75+,2012,2016,3.1986359670000004,False
+Chennai,Tamil Nadu,Male,Uns. Urinary Organ,10,2012-2016,0-75+,2012,2016,0.08417463071,False
+Chennai,Tamil Nadu,Male,Eye,39,2012-2016,0-75+,2012,2016,0.3282810598,False
+Chennai,Tamil Nadu,Male,"Brain, Nervous System",373,2012-2016,0-75+,2012,2016,3.139713725,False
+Chennai,Tamil Nadu,Male,Thyroid,147,2012-2016,0-75+,2012,2016,1.237367071,False
+Chennai,Tamil Nadu,Male,Adrenal Gland,27,2012-2016,0-75+,2012,2016,0.2272715029,False
+Chennai,Tamil Nadu,Male,Hodgkins Disease,150,2012-2016,0-75+,2012,2016,1.2626194609999999,False
+Chennai,Tamil Nadu,Male,NHL,539,2012-2016,0-75+,2012,2016,4.537012595,False
+Chennai,Tamil Nadu,Male,Malignant Imn.Prol D,0,2012-2016,0-75+,2012,2016,0.0,False
+Chennai,Tamil Nadu,Male,Multiple Myeloma,233,2012-2016,0-75+,2012,2016,1.961268896,False
+Chennai,Tamil Nadu,Male,Lymphoid Leukaemia,233,2012-2016,0-75+,2012,2016,1.961268896,False
+Chennai,Tamil Nadu,Male,Myeloid Leukaemia,321,2012-2016,0-75+,2012,2016,2.702005646,False
+Chennai,Tamil Nadu,Male,Leukaemia Uns,54,2012-2016,0-75+,2012,2016,0.4545430058,False
+Chennai,Tamil Nadu,Male,"CMD, O&U, LHM",10,2012-2016,0-75+,2012,2016,0.08417463071,True
+Chennai,Tamil Nadu,Male,Other and Unspecified,673,2012-2016,0-75+,2012,2016,5.664952647,True
+Chennai,Tamil Nadu,Female,Lip,24,2012-2016,0-75+,2012,2016,0.2019437762,False
+Chennai,Tamil Nadu,Female,Tongue,293,2012-2016,0-75+,2012,2016,2.465396934,False
+Chennai,Tamil Nadu,Female,Mouth,505,2012-2016,0-75+,2012,2016,4.249233622999999,False
+Chennai,Tamil Nadu,Female,Salivary Gland,59,2012-2016,0-75+,2012,2016,0.4964451164,False
+Chennai,Tamil Nadu,Female,Tonsil,25,2012-2016,0-75+,2012,2016,0.2103581002,False
+Chennai,Tamil Nadu,Female,Oth. Oropharynx,40,2012-2016,0-75+,2012,2016,0.3365729603,False
+Chennai,Tamil Nadu,Female,Nasopharynx,42,2012-2016,0-75+,2012,2016,0.3534016083,False
+Chennai,Tamil Nadu,Female,Hypopharynx,192,2012-2016,0-75+,2012,2016,1.6155502089999998,False
+Chennai,Tamil Nadu,Female,Pharynx Unspecified,48,2012-2016,0-75+,2012,2016,0.4038875523,False
+Chennai,Tamil Nadu,Female,Oesophagus,424,2012-2016,0-75+,2012,2016,3.5676733789999995,False
+Chennai,Tamil Nadu,Female,Stomach,654,2012-2016,0-75+,2012,2016,5.5029679,False
+Chennai,Tamil Nadu,Female,Small Intestine,30,2012-2016,0-75+,2012,2016,0.2524297202,False
+Chennai,Tamil Nadu,Female,Colon,453,2012-2016,0-75+,2012,2016,3.8116887750000004,False
+Chennai,Tamil Nadu,Female,Rectum,374,2012-2016,0-75+,2012,2016,3.146957178,False
+Chennai,Tamil Nadu,Female,Anus and Anal Canal,86,2012-2016,0-75+,2012,2016,0.7236318646,False
+Chennai,Tamil Nadu,Female,Liver,199,2012-2016,0-75+,2012,2016,1.674450477,False
+Chennai,Tamil Nadu,Female,Gallbladder etc,203,2012-2016,0-75+,2012,2016,1.7081077729999998,False
+Chennai,Tamil Nadu,Female,Pancreas,165,2012-2016,0-75+,2012,2016,1.388363461,False
+Chennai,Tamil Nadu,Female,"Nose, Sinus, etc",44,2012-2016,0-75+,2012,2016,0.3702302563,False
+Chennai,Tamil Nadu,Female,Larynx,81,2012-2016,0-75+,2012,2016,0.6815602445,False
+Chennai,Tamil Nadu,Female,Lung etc.,555,2012-2016,0-75+,2012,2016,4.669949824,False
+Chennai,Tamil Nadu,Female,Other Thoracic Organs,20,2012-2016,0-75+,2012,2016,0.1682864801,False
+Chennai,Tamil Nadu,Female,Bone,103,2012-2016,0-75+,2012,2016,0.8666753727,False
+Chennai,Tamil Nadu,Female,Melanoma of Skin,49,2012-2016,0-75+,2012,2016,0.4123018763,False
+Chennai,Tamil Nadu,Female,Other Skin,136,2012-2016,0-75+,2012,2016,1.144348065,False
+Chennai,Tamil Nadu,Female,Mesothelioma,3,2012-2016,0-75+,2012,2016,0.025242972020000004,False
+Chennai,Tamil Nadu,Female,Kaposi Sarcoma,0,2012-2016,0-75+,2012,2016,0.0,False
+Chennai,Tamil Nadu,Female,Conn. and Soft Tissue,143,2012-2016,0-75+,2012,2016,1.203248333,False
+Chennai,Tamil Nadu,Female,Breast,1564,2012-2016,0-75+,2012,2016,13.16000275,False
+Chennai,Tamil Nadu,Female,Vulva,52,2012-2016,0-75+,2012,2016,0.4375448483,False
+Chennai,Tamil Nadu,Female,Vagina,73,2012-2016,0-75+,2012,2016,0.6142456525,False
+Chennai,Tamil Nadu,Female,Cervix Uteri,1865,2012-2016,0-75+,2012,2016,15.69271427,False
+Chennai,Tamil Nadu,Female,Corpus Uteri,773,2012-2016,0-75+,2012,2016,6.504272457000001,False
+Chennai,Tamil Nadu,Female,Uterus Unspecified,82,2012-2016,0-75+,2012,2016,0.6899745684999999,False
+Chennai,Tamil Nadu,Female,Ovary etc,1027,2012-2016,0-75+,2012,2016,8.641510755,False
+Chennai,Tamil Nadu,Female,Other Female Genital,6,2012-2016,0-75+,2012,2016,0.05048594404000001,False
+Chennai,Tamil Nadu,Female,Placenta,6,2012-2016,0-75+,2012,2016,0.05048594404000001,False
+Chennai,Tamil Nadu,Female,Kidney etc.,126,2012-2016,0-75+,2012,2016,1.060204825,False
+Chennai,Tamil Nadu,Female,Renal Pelvis,0,2012-2016,0-75+,2012,2016,0.0,False
+Chennai,Tamil Nadu,Female,Ureter,3,2012-2016,0-75+,2012,2016,0.025242972020000004,False
+Chennai,Tamil Nadu,Female,Bladder,124,2012-2016,0-75+,2012,2016,1.043376177,False
+Chennai,Tamil Nadu,Female,Uns. Urinary Organ,3,2012-2016,0-75+,2012,2016,0.025242972020000004,False
+Chennai,Tamil Nadu,Female,Eye,17,2012-2016,0-75+,2012,2016,0.1430435081,False
+Chennai,Tamil Nadu,Female,"Brain, Nervous System",260,2012-2016,0-75+,2012,2016,2.187724242,False
+Chennai,Tamil Nadu,Female,Thyroid,356,2012-2016,0-75+,2012,2016,2.995499346,False
+Chennai,Tamil Nadu,Female,Adrenal Gland,17,2012-2016,0-75+,2012,2016,0.1430435081,False
+Chennai,Tamil Nadu,Female,Hodgkins Disease,92,2012-2016,0-75+,2012,2016,0.7741178086,False
+Chennai,Tamil Nadu,Female,NHL,365,2012-2016,0-75+,2012,2016,3.071228262,False
+Chennai,Tamil Nadu,Female,Malignant Imn.Prol D,0,2012-2016,0-75+,2012,2016,0.0,False
+Chennai,Tamil Nadu,Female,Multiple Myeloma,143,2012-2016,0-75+,2012,2016,1.203248333,False
+Chennai,Tamil Nadu,Female,Lymphoid Leukaemia,150,2012-2016,0-75+,2012,2016,1.2621486009999998,False
+Chennai,Tamil Nadu,Female,Myeloid Leukaemia,261,2012-2016,0-75+,2012,2016,2.196138566,False
+Chennai,Tamil Nadu,Female,Leukaemia Uns,57,2012-2016,0-75+,2012,2016,0.4796164684,False
+Chennai,Tamil Nadu,Female,"CMD, O&U, LHM",2,2012-2016,0-75+,2012,2016,0.01682864801,True
+Chennai,Tamil Nadu,Female,Other and Unspecified,529,2012-2016,0-75+,2012,2016,4.4511774,True
+Delhi,Delhi,Male,Lip,137,2012-2014,0-75+,2012,2014,0.49598167950000005,False
+Delhi,Delhi,Male,Tongue,2004,2012-2014,0-75+,2012,2014,7.255089677,False
+Delhi,Delhi,Male,Mouth,2316,2012-2014,0-75+,2012,2014,8.384624597,False
+Delhi,Delhi,Male,Salivary Gland,206,2012-2014,0-75+,2012,2014,0.7457826714,False
+Delhi,Delhi,Male,Tonsil,473,2012-2014,0-75+,2012,2014,1.712403901,False
+Delhi,Delhi,Male,Oth. Oropharynx,379,2012-2014,0-75+,2012,2014,1.372095303,False
+Delhi,Delhi,Male,Nasopharynx,141,2012-2014,0-75+,2012,2014,0.5104628964,False
+Delhi,Delhi,Male,Hypopharynx,454,2012-2014,0-75+,2012,2014,1.6436181200000002,False
+Delhi,Delhi,Male,Pharynx Unspecified,104,2012-2014,0-75+,2012,2014,0.37651163990000003,False
+Delhi,Delhi,Male,Oesophagus,1308,2012-2014,0-75+,2012,2014,4.735357933,False
+Delhi,Delhi,Male,Stomach,806,2012-2014,0-75+,2012,2014,2.917965209,False
+Delhi,Delhi,Male,Small Intestine,114,2012-2014,0-75+,2012,2014,0.41271468219999996,False
+Delhi,Delhi,Male,Colon,810,2012-2014,0-75+,2012,2014,2.9324464260000003,False
+Delhi,Delhi,Male,Rectum,661,2012-2014,0-75+,2012,2014,2.393021096,False
+Delhi,Delhi,Male,Anus and Anal Canal,171,2012-2014,0-75+,2012,2014,0.6190720233,False
+Delhi,Delhi,Male,Liver,825,2012-2014,0-75+,2012,2014,2.98675099,False
+Delhi,Delhi,Male,Gallbladder etc,1123,2012-2014,0-75+,2012,2014,4.06560165,False
+Delhi,Delhi,Male,Pancreas,489,2012-2014,0-75+,2012,2014,1.770328769,False
+Delhi,Delhi,Male,"Nose, Sinus, etc",107,2012-2014,0-75+,2012,2014,0.38737255260000003,False
+Delhi,Delhi,Male,Larynx,1545,2012-2014,0-75+,2012,2014,5.593370035,False
+Delhi,Delhi,Male,Lung etc.,3249,2012-2014,0-75+,2012,2014,11.762368440000001,False
+Delhi,Delhi,Male,Other Thoracic Organs,88,2012-2014,0-75+,2012,2014,0.3185867722,False
+Delhi,Delhi,Male,Bone,521,2012-2014,0-75+,2012,2014,1.886178504,False
+Delhi,Delhi,Male,Melanoma of Skin,244,2012-2014,0-75+,2012,2014,0.8833542321000001,False
+Delhi,Delhi,Male,Other Skin,265,2012-2014,0-75+,2012,2014,0.9593806210000001,False
+Delhi,Delhi,Male,Mesothelioma,4,2012-2014,0-75+,2012,2014,0.014481216920000001,False
+Delhi,Delhi,Male,Kaposi Sarcoma,0,2012-2014,0-75+,2012,2014,0.0,False
+Delhi,Delhi,Male,Conn. and Soft Tissue,441,2012-2014,0-75+,2012,2014,1.596554165,False
+Delhi,Delhi,Male,Breast,315,2012-2014,0-75+,2012,2014,1.140395832,False
+Delhi,Delhi,Male,Penis,195,2012-2014,0-75+,2012,2014,0.7059593249,False
+Delhi,Delhi,Male,Prostate,2020,2012-2014,0-75+,2012,2014,7.313014545,False
+Delhi,Delhi,Male,Testis,233,2012-2014,0-75+,2012,2014,0.8435308855999999,False
+Delhi,Delhi,Male,Other Male Genital,53,2012-2014,0-75+,2012,2014,0.1918761242,False
+Delhi,Delhi,Male,Kidney etc.,582,2012-2014,0-75+,2012,2014,2.107017062,False
+Delhi,Delhi,Male,Renal Pelvis,2,2012-2014,0-75+,2012,2014,0.007240608460000001,False
+Delhi,Delhi,Male,Ureter,7,2012-2014,0-75+,2012,2014,0.02534212961,False
+Delhi,Delhi,Male,Bladder,1296,2012-2014,0-75+,2012,2014,4.691914282,False
+Delhi,Delhi,Male,Uns. Urinary Organ,31,2012-2014,0-75+,2012,2014,0.1122294311,False
+Delhi,Delhi,Male,Eye,106,2012-2014,0-75+,2012,2014,0.3837522484,False
+Delhi,Delhi,Male,"Brain, Nervous System",1054,2012-2014,0-75+,2012,2014,3.8158006589999998,False
+Delhi,Delhi,Male,Thyroid,256,2012-2014,0-75+,2012,2014,0.9267978829,False
+Delhi,Delhi,Male,Adrenal Gland,45,2012-2014,0-75+,2012,2014,0.1629136904,False
+Delhi,Delhi,Male,Hodgkins Disease,454,2012-2014,0-75+,2012,2014,1.6436181200000002,False
+Delhi,Delhi,Male,NHL,1322,2012-2014,0-75+,2012,2014,4.786042192,False
+Delhi,Delhi,Male,Malignant Imn.Prol D,4,2012-2014,0-75+,2012,2014,0.014481216920000001,False
+Delhi,Delhi,Male,Multiple Myeloma,567,2012-2014,0-75+,2012,2014,2.052712498,False
+Delhi,Delhi,Male,Lymphoid Leukaemia,978,2012-2014,0-75+,2012,2014,3.5406575370000004,False
+Delhi,Delhi,Male,Myeloid Leukaemia,764,2012-2014,0-75+,2012,2014,2.765912432,False
+Delhi,Delhi,Male,Leukaemia Uns,185,2012-2014,0-75+,2012,2014,0.6697562826,False
+Delhi,Delhi,Male,"CMD, O&U, LHM",21,2012-2014,0-75+,2012,2014,0.07602638883,True
+Delhi,Delhi,Male,Other and Unspecified,155,2012-2014,0-75+,2012,2014,0.5611471557,True
+Delhi,Delhi,Female,Lip,40,2012-2014,0-75+,2012,2014,0.16460206300000002,False
+Delhi,Delhi,Female,Tongue,627,2012-2014,0-75+,2012,2014,2.580137337,False
+Delhi,Delhi,Female,Mouth,614,2012-2014,0-75+,2012,2014,2.5266416670000003,False
+Delhi,Delhi,Female,Salivary Gland,120,2012-2014,0-75+,2012,2014,0.493806189,False
+Delhi,Delhi,Female,Tonsil,75,2012-2014,0-75+,2012,2014,0.3086288681,False
+Delhi,Delhi,Female,Oth. Oropharynx,60,2012-2014,0-75+,2012,2014,0.2469030945,False
+Delhi,Delhi,Female,Nasopharynx,58,2012-2014,0-75+,2012,2014,0.2386729913,False
+Delhi,Delhi,Female,Hypopharynx,96,2012-2014,0-75+,2012,2014,0.39504495120000005,False
+Delhi,Delhi,Female,Pharynx Unspecified,31,2012-2014,0-75+,2012,2014,0.1275665988,False
+Delhi,Delhi,Female,Oesophagus,723,2012-2014,0-75+,2012,2014,2.975182289,False
+Delhi,Delhi,Female,Stomach,482,2012-2014,0-75+,2012,2014,1.9834548589999998,False
+Delhi,Delhi,Female,Small Intestine,66,2012-2014,0-75+,2012,2014,0.27159340390000003,False
+Delhi,Delhi,Female,Colon,511,2012-2014,0-75+,2012,2014,2.102791355,False
+Delhi,Delhi,Female,Rectum,425,2012-2014,0-75+,2012,2014,1.748896919,False
+Delhi,Delhi,Female,Anus and Anal Canal,68,2012-2014,0-75+,2012,2014,0.2798235071,False
+Delhi,Delhi,Female,Liver,404,2012-2014,0-75+,2012,2014,1.6624808359999999,False
+Delhi,Delhi,Female,Gallbladder etc,2320,2012-2014,0-75+,2012,2014,9.546919653,False
+Delhi,Delhi,Female,Pancreas,355,2012-2014,0-75+,2012,2014,1.460843309,False
+Delhi,Delhi,Female,"Nose, Sinus, etc",55,2012-2014,0-75+,2012,2014,0.2263278366,False
+Delhi,Delhi,Female,Larynx,163,2012-2014,0-75+,2012,2014,0.6707534066999999,False
+Delhi,Delhi,Female,Lung etc.,962,2012-2014,0-75+,2012,2014,3.9586796150000003,False
+Delhi,Delhi,Female,Other Thoracic Organs,61,2012-2014,0-75+,2012,2014,0.2510181461,False
+Delhi,Delhi,Female,Bone,341,2012-2014,0-75+,2012,2014,1.403232587,False
+Delhi,Delhi,Female,Melanoma of Skin,174,2012-2014,0-75+,2012,2014,0.716018974,False
+Delhi,Delhi,Female,Other Skin,190,2012-2014,0-75+,2012,2014,0.7818597992,False
+Delhi,Delhi,Female,Mesothelioma,4,2012-2014,0-75+,2012,2014,0.0164602063,False
+Delhi,Delhi,Female,Kaposi Sarcoma,0,2012-2014,0-75+,2012,2014,0.0,False
+Delhi,Delhi,Female,Conn. and Soft Tissue,350,2012-2014,0-75+,2012,2014,1.440268051,False
+Delhi,Delhi,Female,Breast,8085,2012-2014,0-75+,2012,2014,33.27019198,False
+Delhi,Delhi,Female,Vulva,120,2012-2014,0-75+,2012,2014,0.493806189,False
+Delhi,Delhi,Female,Vagina,93,2012-2014,0-75+,2012,2014,0.3826997965,False
+Delhi,Delhi,Female,Cervix Uteri,2913,2012-2014,0-75+,2012,2014,11.98714524,False
+Delhi,Delhi,Female,Corpus Uteri,1121,2012-2014,0-75+,2012,2014,4.612972815,False
+Delhi,Delhi,Female,Uterus Unspecified,86,2012-2014,0-75+,2012,2014,0.3538944354,False
+Delhi,Delhi,Female,Ovary etc,2020,2012-2014,0-75+,2012,2014,8.312404181,False
+Delhi,Delhi,Female,Other Female Genital,12,2012-2014,0-75+,2012,2014,0.049380618900000006,False
+Delhi,Delhi,Female,Placenta,30,2012-2014,0-75+,2012,2014,0.1234515472,False
+Delhi,Delhi,Female,Kidney etc.,254,2012-2014,0-75+,2012,2014,1.0452230999999998,False
+Delhi,Delhi,Female,Renal Pelvis,4,2012-2014,0-75+,2012,2014,0.0164602063,False
+Delhi,Delhi,Female,Ureter,3,2012-2014,0-75+,2012,2014,0.01234515472,False
+Delhi,Delhi,Female,Bladder,274,2012-2014,0-75+,2012,2014,1.127524131,False
+Delhi,Delhi,Female,Uns. Urinary Organ,9,2012-2014,0-75+,2012,2014,0.037035464170000004,False
+Delhi,Delhi,Female,Eye,77,2012-2014,0-75+,2012,2014,0.3168589713,False
+Delhi,Delhi,Female,"Brain, Nervous System",626,2012-2014,0-75+,2012,2014,2.576022286,False
+Delhi,Delhi,Female,Thyroid,495,2012-2014,0-75+,2012,2014,2.03695053,False
+Delhi,Delhi,Female,Adrenal Gland,40,2012-2014,0-75+,2012,2014,0.16460206300000002,False
+Delhi,Delhi,Female,Hodgkins Disease,205,2012-2014,0-75+,2012,2014,0.8435855728,False
+Delhi,Delhi,Female,NHL,788,2012-2014,0-75+,2012,2014,3.2426606409999996,False
+Delhi,Delhi,Female,Malignant Imn.Prol D,0,2012-2014,0-75+,2012,2014,0.0,False
+Delhi,Delhi,Female,Multiple Myeloma,356,2012-2014,0-75+,2012,2014,1.464958361,False
+Delhi,Delhi,Female,Lymphoid Leukaemia,496,2012-2014,0-75+,2012,2014,2.0410655810000002,False
+Delhi,Delhi,Female,Myeloid Leukaemia,468,2012-2014,0-75+,2012,2014,1.9258441370000001,False
+Delhi,Delhi,Female,Leukaemia Uns,121,2012-2014,0-75+,2012,2014,0.4979212405,False
+Delhi,Delhi,Female,"CMD, O&U, LHM",16,2012-2014,0-75+,2012,2014,0.0658408252,True
+Delhi,Delhi,Female,Other and Unspecified,978,2012-2014,0-75+,2012,2014,4.02452044,True
+Hyderabad,Telangana,Male,Lip,40,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Tongue,405,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Mouth,682,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Salivary Gland,33,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Tonsil,26,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Oth. Oropharynx,29,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Nasopharynx,26,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Hypopharynx,84,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Pharynx Unspecified,4,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Oesophagus,146,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Stomach,291,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Small Intestine,21,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Colon,193,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Rectum,217,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Anus and Anal Canal,44,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Liver,136,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Gallbladder etc,76,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Pancreas,82,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,"Nose, Sinus, etc",32,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Larynx,133,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Lung etc.,561,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Other Thoracic Organs,21,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Bone,47,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Melanoma of Skin,77,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Other Skin,8,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Mesothelioma,0,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Kaposi Sarcoma,0,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Conn. and Soft Tissue,78,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Breast,42,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Penis,45,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Prostate,241,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Testis,52,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Other Male Genital,3,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Kidney etc.,101,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Renal Pelvis,3,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Ureter,2,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Bladder,87,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Uns. Urinary Organ,0,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Eye,14,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,"Brain, Nervous System",145,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Thyroid,84,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Adrenal Gland,2,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Hodgkins Disease,71,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,NHL,235,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Malignant Imn.Prol D,0,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Multiple Myeloma,78,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Lymphoid Leukaemia,154,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Myeloid Leukaemia,154,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,Leukaemia Uns,3,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Male,"CMD, O&U, LHM",9,2014-2016,0-75+,2014,2016,,True
+Hyderabad,Telangana,Male,Other and Unspecified,126,2014-2016,0-75+,2014,2016,,True
+Hyderabad,Telangana,Female,Lip,5,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Tongue,149,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Mouth,193,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Salivary Gland,29,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Tonsil,6,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Oth. Oropharynx,11,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Nasopharynx,13,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Hypopharynx,72,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Pharynx Unspecified,2,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Oesophagus,140,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Stomach,160,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Small Intestine,12,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Colon,140,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Rectum,121,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Anus and Anal Canal,42,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Liver,55,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Gallbladder etc,62,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Pancreas,55,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,"Nose, Sinus, etc",15,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Larynx,9,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Lung etc.,262,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Other Thoracic Organs,7,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Bone,42,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Melanoma of Skin,57,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Other Skin,1,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Mesothelioma,0,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Kaposi Sarcoma,1,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Conn. and Soft Tissue,75,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Breast,2291,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Vulva,19,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Vagina,31,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Cervix Uteri,563,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Corpus Uteri,353,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Uterus Unspecified,16,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Ovary etc,445,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Other Female Genital,5,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Placenta,1,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Kidney etc.,41,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Renal Pelvis,1,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Ureter,1,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Bladder,29,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Uns. Urinary Organ,1,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Eye,16,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,"Brain, Nervous System",92,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Thyroid,211,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Adrenal Gland,5,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Hodgkins Disease,37,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,NHL,185,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Malignant Imn.Prol D,0,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Multiple Myeloma,67,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Lymphoid Leukaemia,74,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Myeloid Leukaemia,141,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,Leukaemia Uns,1,2014-2016,0-75+,2014,2016,,False
+Hyderabad,Telangana,Female,"CMD, O&U, LHM",9,2014-2016,0-75+,2014,2016,,True
+Hyderabad,Telangana,Female,Other and Unspecified,82,2014-2016,0-75+,2014,2016,,True
+Kolkata,West Bengal,Male,Lip,26,2012-2015,0-75+,2012,2015,0.28044603,False
+Kolkata,West Bengal,Male,Tongue,507,2012-2015,0-75+,2012,2015,5.468697585,False
+Kolkata,West Bengal,Male,Mouth,682,2012-2015,0-75+,2012,2015,7.356315094,False
+Kolkata,West Bengal,Male,Salivary Gland,78,2012-2015,0-75+,2012,2015,0.8413380899999999,False
+Kolkata,West Bengal,Male,Tonsil,67,2012-2015,0-75+,2012,2015,0.7226878465000001,False
+Kolkata,West Bengal,Male,Oth. Oropharynx,41,2012-2015,0-75+,2012,2015,0.4422418165,False
+Kolkata,West Bengal,Male,Nasopharynx,44,2012-2015,0-75+,2012,2015,0.47460097380000005,False
+Kolkata,West Bengal,Male,Hypopharynx,184,2012-2015,0-75+,2012,2015,1.9846949820000002,False
+Kolkata,West Bengal,Male,Pharynx Unspecified,54,2012-2015,0-75+,2012,2015,0.5824648315000001,False
+Kolkata,West Bengal,Male,Oesophagus,317,2012-2015,0-75+,2012,2015,3.4192842889999997,False
+Kolkata,West Bengal,Male,Stomach,469,2012-2015,0-75+,2012,2015,5.058814926,False
+Kolkata,West Bengal,Male,Small Intestine,33,2012-2015,0-75+,2012,2015,0.3559507304,False
+Kolkata,West Bengal,Male,Colon,351,2012-2015,0-75+,2012,2015,3.786021405,False
+Kolkata,West Bengal,Male,Rectum,230,2012-2015,0-75+,2012,2015,2.4808687270000003,False
+Kolkata,West Bengal,Male,Anus and Anal Canal,45,2012-2015,0-75+,2012,2015,0.48538735959999996,False
+Kolkata,West Bengal,Male,Liver,361,2012-2015,0-75+,2012,2015,3.893885263,False
+Kolkata,West Bengal,Male,Gallbladder etc,350,2012-2015,0-75+,2012,2015,3.7752350189999997,False
+Kolkata,West Bengal,Male,Pancreas,243,2012-2015,0-75+,2012,2015,2.621091742,False
+Kolkata,West Bengal,Male,"Nose, Sinus, etc",43,2012-2015,0-75+,2012,2015,0.46381458810000004,False
+Kolkata,West Bengal,Male,Larynx,481,2012-2015,0-75+,2012,2015,5.188251555,False
+Kolkata,West Bengal,Male,Lung etc.,2040,2012-2015,0-75+,2012,2015,22.00422697,False
+Kolkata,West Bengal,Male,Other Thoracic Organs,36,2012-2015,0-75+,2012,2015,0.3883098877,False
+Kolkata,West Bengal,Male,Bone,123,2012-2015,0-75+,2012,2015,1.3267254499999999,False
+Kolkata,West Bengal,Male,Melanoma of Skin,27,2012-2015,0-75+,2012,2015,0.2912324158,False
+Kolkata,West Bengal,Male,Other Skin,140,2012-2015,0-75+,2012,2015,1.510094008,False
+Kolkata,West Bengal,Male,Mesothelioma,0,2012-2015,0-75+,2012,2015,0.0,False
+Kolkata,West Bengal,Male,Kaposi Sarcoma,0,2012-2015,0-75+,2012,2015,0.0,False
+Kolkata,West Bengal,Male,Conn. and Soft Tissue,111,2012-2015,0-75+,2012,2015,1.19728882,False
+Kolkata,West Bengal,Male,Breast,91,2012-2015,0-75+,2012,2015,0.981561105,False
+Kolkata,West Bengal,Male,Penis,78,2012-2015,0-75+,2012,2015,0.8413380899999999,False
+Kolkata,West Bengal,Male,Prostate,698,2012-2015,0-75+,2012,2015,7.5288972670000005,False
+Kolkata,West Bengal,Male,Testis,53,2012-2015,0-75+,2012,2015,0.5716784458,False
+Kolkata,West Bengal,Male,Other Male Genital,0,2012-2015,0-75+,2012,2015,0.0,False
+Kolkata,West Bengal,Male,Kidney etc.,181,2012-2015,0-75+,2012,2015,1.9523358240000002,False
+Kolkata,West Bengal,Male,Renal Pelvis,1,2012-2015,0-75+,2012,2015,0.01078638577,False
+Kolkata,West Bengal,Male,Ureter,1,2012-2015,0-75+,2012,2015,0.01078638577,False
+Kolkata,West Bengal,Male,Bladder,424,2012-2015,0-75+,2012,2015,4.573427566,False
+Kolkata,West Bengal,Male,Uns. Urinary Organ,4,2012-2015,0-75+,2012,2015,0.04314554308,False
+Kolkata,West Bengal,Male,Eye,15,2012-2015,0-75+,2012,2015,0.16179578649999998,False
+Kolkata,West Bengal,Male,"Brain, Nervous System",164,2012-2015,0-75+,2012,2015,1.768967266,False
+Kolkata,West Bengal,Male,Thyroid,78,2012-2015,0-75+,2012,2015,0.8413380899999999,False
+Kolkata,West Bengal,Male,Adrenal Gland,2,2012-2015,0-75+,2012,2015,0.02157277154,False
+Kolkata,West Bengal,Male,Hodgkins Disease,103,2012-2015,0-75+,2012,2015,1.110997734,False
+Kolkata,West Bengal,Male,NHL,277,2012-2015,0-75+,2012,2015,2.987828858,False
+Kolkata,West Bengal,Male,Malignant Imn.Prol D,0,2012-2015,0-75+,2012,2015,0.0,False
+Kolkata,West Bengal,Male,Multiple Myeloma,120,2012-2015,0-75+,2012,2015,1.2943662919999999,False
+Kolkata,West Bengal,Male,Lymphoid Leukaemia,78,2012-2015,0-75+,2012,2015,0.8413380899999999,False
+Kolkata,West Bengal,Male,Myeloid Leukaemia,144,2012-2015,0-75+,2012,2015,1.553239551,False
+Kolkata,West Bengal,Male,Leukaemia Uns,38,2012-2015,0-75+,2012,2015,0.40988265920000005,False
+Kolkata,West Bengal,Male,"CMD, O&U, LHM",0,2012-2015,0-75+,2012,2015,0.0,True
+Kolkata,West Bengal,Male,Other and Unspecified,553,2012-2015,0-75+,2012,2015,5.96487133,True
+Kolkata,West Bengal,Female,Lip,13,2012-2015,0-75+,2012,2015,0.1505087253,False
+Kolkata,West Bengal,Female,Tongue,195,2012-2015,0-75+,2012,2015,2.257630879,False
+Kolkata,West Bengal,Female,Mouth,267,2012-2015,0-75+,2012,2015,3.091217665,False
+Kolkata,West Bengal,Female,Salivary Gland,32,2012-2015,0-75+,2012,2015,0.3704830161,False
+Kolkata,West Bengal,Female,Tonsil,24,2012-2015,0-75+,2012,2015,0.27786226210000003,False
+Kolkata,West Bengal,Female,Oth. Oropharynx,12,2012-2015,0-75+,2012,2015,0.13893113099999999,False
+Kolkata,West Bengal,Female,Nasopharynx,20,2012-2015,0-75+,2012,2015,0.231551885,False
+Kolkata,West Bengal,Female,Hypopharynx,23,2012-2015,0-75+,2012,2015,0.2662846678,False
+Kolkata,West Bengal,Female,Pharynx Unspecified,16,2012-2015,0-75+,2012,2015,0.185241508,False
+Kolkata,West Bengal,Female,Oesophagus,148,2012-2015,0-75+,2012,2015,1.7134839489999998,False
+Kolkata,West Bengal,Female,Stomach,246,2012-2015,0-75+,2012,2015,2.848088186,False
+Kolkata,West Bengal,Female,Small Intestine,9,2012-2015,0-75+,2012,2015,0.10419834830000001,False
+Kolkata,West Bengal,Female,Colon,227,2012-2015,0-75+,2012,2015,2.628113895,False
+Kolkata,West Bengal,Female,Rectum,174,2012-2015,0-75+,2012,2015,2.0145014,False
+Kolkata,West Bengal,Female,Anus and Anal Canal,31,2012-2015,0-75+,2012,2015,0.35890542179999996,False
+Kolkata,West Bengal,Female,Liver,195,2012-2015,0-75+,2012,2015,2.257630879,False
+Kolkata,West Bengal,Female,Gallbladder etc,664,2012-2015,0-75+,2012,2015,7.687522584000001,False
+Kolkata,West Bengal,Female,Pancreas,174,2012-2015,0-75+,2012,2015,2.0145014,False
+Kolkata,West Bengal,Female,"Nose, Sinus, etc",14,2012-2015,0-75+,2012,2015,0.1620863195,False
+Kolkata,West Bengal,Female,Larynx,64,2012-2015,0-75+,2012,2015,0.7409660321,False
+Kolkata,West Bengal,Female,Lung etc.,602,2012-2015,0-75+,2012,2015,6.969711739999999,False
+Kolkata,West Bengal,Female,Other Thoracic Organs,38,2012-2015,0-75+,2012,2015,0.4399485816,False
+Kolkata,West Bengal,Female,Bone,78,2012-2015,0-75+,2012,2015,0.9030523517000001,False
+Kolkata,West Bengal,Female,Melanoma of Skin,21,2012-2015,0-75+,2012,2015,0.2431294793,False
+Kolkata,West Bengal,Female,Other Skin,96,2012-2015,0-75+,2012,2015,1.1114490479999999,False
+Kolkata,West Bengal,Female,Mesothelioma,0,2012-2015,0-75+,2012,2015,0.0,False
+Kolkata,West Bengal,Female,Kaposi Sarcoma,0,2012-2015,0-75+,2012,2015,0.0,False
+Kolkata,West Bengal,Female,Conn. and Soft Tissue,79,2012-2015,0-75+,2012,2015,0.9146299459,False
+Kolkata,West Bengal,Female,Breast,2271,2012-2015,0-75+,2012,2015,26.292716549999998,False
+Kolkata,West Bengal,Female,Vulva,36,2012-2015,0-75+,2012,2015,0.41679339309999996,False
+Kolkata,West Bengal,Female,Vagina,60,2012-2015,0-75+,2012,2015,0.6946556551,False
+Kolkata,West Bengal,Female,Cervix Uteri,902,2012-2015,0-75+,2012,2015,10.44299002,False
+Kolkata,West Bengal,Female,Corpus Uteri,325,2012-2015,0-75+,2012,2015,3.762718132,False
+Kolkata,West Bengal,Female,Uterus Unspecified,80,2012-2015,0-75+,2012,2015,0.9262075402,False
+Kolkata,West Bengal,Female,Ovary etc,697,2012-2015,0-75+,2012,2015,8.069583194,False
+Kolkata,West Bengal,Female,Other Female Genital,4,2012-2015,0-75+,2012,2015,0.04631037701,False
+Kolkata,West Bengal,Female,Placenta,5,2012-2015,0-75+,2012,2015,0.05788797126,False
+Kolkata,West Bengal,Female,Kidney etc.,94,2012-2015,0-75+,2012,2015,1.08829386,False
+Kolkata,West Bengal,Female,Renal Pelvis,0,2012-2015,0-75+,2012,2015,0.0,False
+Kolkata,West Bengal,Female,Ureter,2,2012-2015,0-75+,2012,2015,0.0231551885,False
+Kolkata,West Bengal,Female,Bladder,72,2012-2015,0-75+,2012,2015,0.8335867861999999,False
+Kolkata,West Bengal,Female,Uns. Urinary Organ,5,2012-2015,0-75+,2012,2015,0.05788797126,False
+Kolkata,West Bengal,Female,Eye,10,2012-2015,0-75+,2012,2015,0.1157759425,False
+Kolkata,West Bengal,Female,"Brain, Nervous System",111,2012-2015,0-75+,2012,2015,1.285112962,False
+Kolkata,West Bengal,Female,Thyroid,193,2012-2015,0-75+,2012,2015,2.234475691,False
+Kolkata,West Bengal,Female,Adrenal Gland,4,2012-2015,0-75+,2012,2015,0.04631037701,False
+Kolkata,West Bengal,Female,Hodgkins Disease,51,2012-2015,0-75+,2012,2015,0.5904573069,False
+Kolkata,West Bengal,Female,NHL,157,2012-2015,0-75+,2012,2015,1.8176822979999998,False
+Kolkata,West Bengal,Female,Malignant Imn.Prol D,0,2012-2015,0-75+,2012,2015,0.0,False
+Kolkata,West Bengal,Female,Multiple Myeloma,79,2012-2015,0-75+,2012,2015,0.9146299459,False
+Kolkata,West Bengal,Female,Lymphoid Leukaemia,62,2012-2015,0-75+,2012,2015,0.7178108435999999,False
+Kolkata,West Bengal,Female,Myeloid Leukaemia,86,2012-2015,0-75+,2012,2015,0.9956731057,False
+Kolkata,West Bengal,Female,Leukaemia Uns,27,2012-2015,0-75+,2012,2015,0.3125950448,False
+Kolkata,West Bengal,Female,"CMD, O&U, LHM",0,2012-2015,0-75+,2012,2015,0.0,True
+Kolkata,West Bengal,Female,Other and Unspecified,356,2012-2015,0-75+,2012,2015,4.121623554,True
+Kollam,Kerala,Male,Lip,6,2012-2016,0-75+,2012,2016,0.09630163212000001,False
+Kollam,Kerala,Male,Tongue,427,2012-2016,0-75+,2012,2016,6.853466153,False
+Kollam,Kerala,Male,Mouth,523,2012-2016,0-75+,2012,2016,8.394292266,False
+Kollam,Kerala,Male,Salivary Gland,55,2012-2016,0-75+,2012,2016,0.8827649611,False
+Kollam,Kerala,Male,Tonsil,34,2012-2016,0-75+,2012,2016,0.5457092487,False
+Kollam,Kerala,Male,Oth. Oropharynx,171,2012-2016,0-75+,2012,2016,2.744596515,False
+Kollam,Kerala,Male,Nasopharynx,37,2012-2016,0-75+,2012,2016,0.5938600647,False
+Kollam,Kerala,Male,Hypopharynx,167,2012-2016,0-75+,2012,2016,2.680395427,False
+Kollam,Kerala,Male,Pharynx Unspecified,11,2012-2016,0-75+,2012,2016,0.1765529922,False
+Kollam,Kerala,Male,Oesophagus,342,2012-2016,0-75+,2012,2016,5.489193031,False
+Kollam,Kerala,Male,Stomach,470,2012-2016,0-75+,2012,2016,7.543627849,False
+Kollam,Kerala,Male,Small Intestine,37,2012-2016,0-75+,2012,2016,0.5938600647,False
+Kollam,Kerala,Male,Colon,313,2012-2016,0-75+,2012,2016,5.023735142,False
+Kollam,Kerala,Male,Rectum,459,2012-2016,0-75+,2012,2016,7.367074857,False
+Kollam,Kerala,Male,Anus and Anal Canal,11,2012-2016,0-75+,2012,2016,0.1765529922,False
+Kollam,Kerala,Male,Liver,481,2012-2016,0-75+,2012,2016,7.720180842,False
+Kollam,Kerala,Male,Gallbladder etc,117,2012-2016,0-75+,2012,2016,1.8778818259999999,False
+Kollam,Kerala,Male,Pancreas,193,2012-2016,0-75+,2012,2016,3.0977025,False
+Kollam,Kerala,Male,"Nose, Sinus, etc",44,2012-2016,0-75+,2012,2016,0.7062119689,False
+Kollam,Kerala,Male,Larynx,431,2012-2016,0-75+,2012,2016,6.917667241,False
+Kollam,Kerala,Male,Lung etc.,1833,2012-2016,0-75+,2012,2016,29.42014861,False
+Kollam,Kerala,Male,Other Thoracic Organs,25,2012-2016,0-75+,2012,2016,0.4012568005,False
+Kollam,Kerala,Male,Bone,65,2012-2016,0-75+,2012,2016,1.043267681,False
+Kollam,Kerala,Male,Melanoma of Skin,34,2012-2016,0-75+,2012,2016,0.5457092487,False
+Kollam,Kerala,Male,Other Skin,134,2012-2016,0-75+,2012,2016,2.1507364509999998,False
+Kollam,Kerala,Male,Mesothelioma,0,2012-2016,0-75+,2012,2016,0.0,False
+Kollam,Kerala,Male,Kaposi Sarcoma,0,2012-2016,0-75+,2012,2016,0.0,False
+Kollam,Kerala,Male,Conn. and Soft Tissue,110,2012-2016,0-75+,2012,2016,1.765529922,False
+Kollam,Kerala,Male,Breast,31,2012-2016,0-75+,2012,2016,0.49755843260000004,False
+Kollam,Kerala,Male,Penis,54,2012-2016,0-75+,2012,2016,0.8667146890999999,False
+Kollam,Kerala,Male,Prostate,560,2012-2016,0-75+,2012,2016,8.988152331,False
+Kollam,Kerala,Male,Testis,40,2012-2016,0-75+,2012,2016,0.6420108808,False
+Kollam,Kerala,Male,Other Male Genital,0,2012-2016,0-75+,2012,2016,0.0,False
+Kollam,Kerala,Male,Kidney etc.,177,2012-2016,0-75+,2012,2016,2.840898148,False
+Kollam,Kerala,Male,Renal Pelvis,2,2012-2016,0-75+,2012,2016,0.03210054404,False
+Kollam,Kerala,Male,Ureter,3,2012-2016,0-75+,2012,2016,0.048150816060000004,False
+Kollam,Kerala,Male,Bladder,305,2012-2016,0-75+,2012,2016,4.895332966,False
+Kollam,Kerala,Male,Uns. Urinary Organ,1,2012-2016,0-75+,2012,2016,0.01605027202,False
+Kollam,Kerala,Male,Eye,10,2012-2016,0-75+,2012,2016,0.1605027202,False
+Kollam,Kerala,Male,"Brain, Nervous System",228,2012-2016,0-75+,2012,2016,3.659462021,False
+Kollam,Kerala,Male,Thyroid,246,2012-2016,0-75+,2012,2016,3.948366917,False
+Kollam,Kerala,Male,Adrenal Gland,4,2012-2016,0-75+,2012,2016,0.06420108808,False
+Kollam,Kerala,Male,Hodgkins Disease,76,2012-2016,0-75+,2012,2016,1.219820674,False
+Kollam,Kerala,Male,NHL,353,2012-2016,0-75+,2012,2016,5.6657460230000005,False
+Kollam,Kerala,Male,Malignant Imn.Prol D,2,2012-2016,0-75+,2012,2016,0.03210054404,False
+Kollam,Kerala,Male,Multiple Myeloma,268,2012-2016,0-75+,2012,2016,4.301472901,False
+Kollam,Kerala,Male,Lymphoid Leukaemia,112,2012-2016,0-75+,2012,2016,1.797630466,False
+Kollam,Kerala,Male,Myeloid Leukaemia,190,2012-2016,0-75+,2012,2016,3.049551684,False
+Kollam,Kerala,Male,Leukaemia Uns,32,2012-2016,0-75+,2012,2016,0.5136087046,False
+Kollam,Kerala,Male,"CMD, O&U, LHM",8,2012-2016,0-75+,2012,2016,0.1284021762,True
+Kollam,Kerala,Male,Other and Unspecified,698,2012-2016,0-75+,2012,2016,11.20308987,True
+Kollam,Kerala,Female,Lip,22,2012-2016,0-75+,2012,2016,0.31283451959999997,False
+Kollam,Kerala,Female,Tongue,225,2012-2016,0-75+,2012,2016,3.199443951,False
+Kollam,Kerala,Female,Mouth,366,2012-2016,0-75+,2012,2016,5.204428827,False
+Kollam,Kerala,Female,Salivary Gland,61,2012-2016,0-75+,2012,2016,0.8674048045000001,False
+Kollam,Kerala,Female,Tonsil,4,2012-2016,0-75+,2012,2016,0.05687900357,False
+Kollam,Kerala,Female,Oth. Oropharynx,8,2012-2016,0-75+,2012,2016,0.11375800709999999,False
+Kollam,Kerala,Female,Nasopharynx,15,2012-2016,0-75+,2012,2016,0.2132962634,False
+Kollam,Kerala,Female,Hypopharynx,15,2012-2016,0-75+,2012,2016,0.2132962634,False
+Kollam,Kerala,Female,Pharynx Unspecified,3,2012-2016,0-75+,2012,2016,0.042659252679999995,False
+Kollam,Kerala,Female,Oesophagus,142,2012-2016,0-75+,2012,2016,2.019204627,False
+Kollam,Kerala,Female,Stomach,186,2012-2016,0-75+,2012,2016,2.644873666,False
+Kollam,Kerala,Female,Small Intestine,26,2012-2016,0-75+,2012,2016,0.3697135232,False
+Kollam,Kerala,Female,Colon,224,2012-2016,0-75+,2012,2016,3.1852242,False
+Kollam,Kerala,Female,Rectum,374,2012-2016,0-75+,2012,2016,5.318186834,False
+Kollam,Kerala,Female,Anus and Anal Canal,10,2012-2016,0-75+,2012,2016,0.14219750890000002,False
+Kollam,Kerala,Female,Liver,120,2012-2016,0-75+,2012,2016,1.706370107,False
+Kollam,Kerala,Female,Gallbladder etc,97,2012-2016,0-75+,2012,2016,1.379315837,False
+Kollam,Kerala,Female,Pancreas,114,2012-2016,0-75+,2012,2016,1.621051602,False
+Kollam,Kerala,Female,"Nose, Sinus, etc",14,2012-2016,0-75+,2012,2016,0.1990765125,False
+Kollam,Kerala,Female,Larynx,20,2012-2016,0-75+,2012,2016,0.2843950179,False
+Kollam,Kerala,Female,Lung etc.,359,2012-2016,0-75+,2012,2016,5.10489057,False
+Kollam,Kerala,Female,Other Thoracic Organs,9,2012-2016,0-75+,2012,2016,0.127977758,False
+Kollam,Kerala,Female,Bone,52,2012-2016,0-75+,2012,2016,0.7394270464,False
+Kollam,Kerala,Female,Melanoma of Skin,31,2012-2016,0-75+,2012,2016,0.44081227770000003,False
+Kollam,Kerala,Female,Other Skin,135,2012-2016,0-75+,2012,2016,1.919666371,False
+Kollam,Kerala,Female,Mesothelioma,1,2012-2016,0-75+,2012,2016,0.01421975089,False
+Kollam,Kerala,Female,Kaposi Sarcoma,0,2012-2016,0-75+,2012,2016,0.0,False
+Kollam,Kerala,Female,Conn. and Soft Tissue,92,2012-2016,0-75+,2012,2016,1.308217082,False
+Kollam,Kerala,Female,Breast,2833,2012-2016,0-75+,2012,2016,40.28455428,False
+Kollam,Kerala,Female,Vulva,6,2012-2016,0-75+,2012,2016,0.08531850535999999,False
+Kollam,Kerala,Female,Vagina,15,2012-2016,0-75+,2012,2016,0.2132962634,False
+Kollam,Kerala,Female,Cervix Uteri,630,2012-2016,0-75+,2012,2016,8.958443062,False
+Kollam,Kerala,Female,Corpus Uteri,306,2012-2016,0-75+,2012,2016,4.351243773,False
+Kollam,Kerala,Female,Uterus Unspecified,28,2012-2016,0-75+,2012,2016,0.398153025,False
+Kollam,Kerala,Female,Ovary etc,503,2012-2016,0-75+,2012,2016,7.152534698999999,False
+Kollam,Kerala,Female,Other Female Genital,6,2012-2016,0-75+,2012,2016,0.08531850535999999,False
+Kollam,Kerala,Female,Placenta,0,2012-2016,0-75+,2012,2016,0.0,False
+Kollam,Kerala,Female,Kidney etc.,52,2012-2016,0-75+,2012,2016,0.7394270464,False
+Kollam,Kerala,Female,Renal Pelvis,0,2012-2016,0-75+,2012,2016,0.0,False
+Kollam,Kerala,Female,Ureter,2,2012-2016,0-75+,2012,2016,0.02843950179,False
+Kollam,Kerala,Female,Bladder,51,2012-2016,0-75+,2012,2016,0.7252072955,False
+Kollam,Kerala,Female,Uns. Urinary Organ,3,2012-2016,0-75+,2012,2016,0.042659252679999995,False
+Kollam,Kerala,Female,Eye,11,2012-2016,0-75+,2012,2016,0.15641725979999999,False
+Kollam,Kerala,Female,"Brain, Nervous System",139,2012-2016,0-75+,2012,2016,1.976545374,False
+Kollam,Kerala,Female,Thyroid,1090,2012-2016,0-75+,2012,2016,15.49952847,False
+Kollam,Kerala,Female,Adrenal Gland,6,2012-2016,0-75+,2012,2016,0.08531850535999999,False
+Kollam,Kerala,Female,Hodgkins Disease,45,2012-2016,0-75+,2012,2016,0.6398887902,False
+Kollam,Kerala,Female,NHL,249,2012-2016,0-75+,2012,2016,3.540717972,False
+Kollam,Kerala,Female,Malignant Imn.Prol D,3,2012-2016,0-75+,2012,2016,0.042659252679999995,False
+Kollam,Kerala,Female,Multiple Myeloma,246,2012-2016,0-75+,2012,2016,3.4980587200000004,False
+Kollam,Kerala,Female,Lymphoid Leukaemia,79,2012-2016,0-75+,2012,2016,1.123360321,False
+Kollam,Kerala,Female,Myeloid Leukaemia,164,2012-2016,0-75+,2012,2016,2.332039146,False
+Kollam,Kerala,Female,Leukaemia Uns,25,2012-2016,0-75+,2012,2016,0.3554937723,False
+Kollam,Kerala,Female,"CMD, O&U, LHM",4,2012-2016,0-75+,2012,2016,0.05687900357,True
+Kollam,Kerala,Female,Other and Unspecified,559,2012-2016,0-75+,2012,2016,7.948840749,True
+Mumbai,Maharashtra,Male,Lip,113,2012-2015,0-75+,2012,2015,0.41892928640000004,False
+Mumbai,Maharashtra,Male,Tongue,1362,2012-2015,0-75+,2012,2015,5.049395469999999,False
+Mumbai,Maharashtra,Male,Mouth,2510,2012-2015,0-75+,2012,2015,9.305420433,False
+Mumbai,Maharashtra,Male,Salivary Gland,122,2012-2015,0-75+,2012,2015,0.45229533580000003,False
+Mumbai,Maharashtra,Male,Tonsil,173,2012-2015,0-75+,2012,2015,0.6413696154999999,False
+Mumbai,Maharashtra,Male,Oth. Oropharynx,167,2012-2015,0-75+,2012,2015,0.6191255826,False
+Mumbai,Maharashtra,Male,Nasopharynx,113,2012-2015,0-75+,2012,2015,0.41892928640000004,False
+Mumbai,Maharashtra,Male,Hypopharynx,522,2012-2015,0-75+,2012,2015,1.935230863,False
+Mumbai,Maharashtra,Male,Pharynx Unspecified,145,2012-2015,0-75+,2012,2015,0.5375641286,False
+Mumbai,Maharashtra,Male,Oesophagus,948,2012-2015,0-75+,2012,2015,3.5145572,False
+Mumbai,Maharashtra,Male,Stomach,1138,2012-2015,0-75+,2012,2015,4.218951575,False
+Mumbai,Maharashtra,Male,Small Intestine,96,2012-2015,0-75+,2012,2015,0.3559045265,False
+Mumbai,Maharashtra,Male,Colon,933,2012-2015,0-75+,2012,2015,3.458947117,False
+Mumbai,Maharashtra,Male,Rectum,778,2012-2015,0-75+,2012,2015,2.8843096,False
+Mumbai,Maharashtra,Male,Anus and Anal Canal,112,2012-2015,0-75+,2012,2015,0.4152219476,False
+Mumbai,Maharashtra,Male,Liver,1559,2012-2015,0-75+,2012,2015,5.779741217000001,False
+Mumbai,Maharashtra,Male,Gallbladder etc,489,2012-2015,0-75+,2012,2015,1.8128886819999999,False
+Mumbai,Maharashtra,Male,Pancreas,734,2012-2015,0-75+,2012,2015,2.721186692,False
+Mumbai,Maharashtra,Male,"Nose, Sinus, etc",136,2012-2015,0-75+,2012,2015,0.5041980793,False
+Mumbai,Maharashtra,Male,Larynx,960,2012-2015,0-75+,2012,2015,3.559045265,False
+Mumbai,Maharashtra,Male,Lung etc.,2554,2012-2015,0-75+,2012,2015,9.468543341,False
+Mumbai,Maharashtra,Male,Other Thoracic Organs,41,2012-2015,0-75+,2012,2015,0.1520008915,False
+Mumbai,Maharashtra,Male,Bone,297,2012-2015,0-75+,2012,2015,1.101079629,False
+Mumbai,Maharashtra,Male,Melanoma of Skin,57,2012-2015,0-75+,2012,2015,0.2113183126,False
+Mumbai,Maharashtra,Male,Other Skin,333,2012-2015,0-75+,2012,2015,1.234543826,False
+Mumbai,Maharashtra,Male,Mesothelioma,1,2012-2015,0-75+,2012,2015,0.0037073388180000003,False
+Mumbai,Maharashtra,Male,Kaposi Sarcoma,2,2012-2015,0-75+,2012,2015,0.007414677636000001,False
+Mumbai,Maharashtra,Male,Conn. and Soft Tissue,309,2012-2015,0-75+,2012,2015,1.145567695,False
+Mumbai,Maharashtra,Male,Breast,205,2012-2015,0-75+,2012,2015,0.7600044577,False
+Mumbai,Maharashtra,Male,Penis,175,2012-2015,0-75+,2012,2015,0.6487842932,False
+Mumbai,Maharashtra,Male,Prostate,2148,2012-2015,0-75+,2012,2015,7.963363781000001,False
+Mumbai,Maharashtra,Male,Testis,202,2012-2015,0-75+,2012,2015,0.7488824412,False
+Mumbai,Maharashtra,Male,Other Male Genital,14,2012-2015,0-75+,2012,2015,0.05190274345,False
+Mumbai,Maharashtra,Male,Kidney etc.,626,2012-2015,0-75+,2012,2015,2.3207941,False
+Mumbai,Maharashtra,Male,Renal Pelvis,4,2012-2015,0-75+,2012,2015,0.01482935527,False
+Mumbai,Maharashtra,Male,Ureter,5,2012-2015,0-75+,2012,2015,0.01853669409,False
+Mumbai,Maharashtra,Male,Bladder,886,2012-2015,0-75+,2012,2015,3.2847021929999998,False
+Mumbai,Maharashtra,Male,Uns. Urinary Organ,6,2012-2015,0-75+,2012,2015,0.02224403291,False
+Mumbai,Maharashtra,Male,Eye,28,2012-2015,0-75+,2012,2015,0.1038054869,False
+Mumbai,Maharashtra,Male,"Brain, Nervous System",887,2012-2015,0-75+,2012,2015,3.288409532,False
+Mumbai,Maharashtra,Male,Thyroid,233,2012-2015,0-75+,2012,2015,0.8638099445999999,False
+Mumbai,Maharashtra,Male,Adrenal Gland,25,2012-2015,0-75+,2012,2015,0.09268347045,False
+Mumbai,Maharashtra,Male,Hodgkins Disease,273,2012-2015,0-75+,2012,2015,1.012103497,False
+Mumbai,Maharashtra,Male,NHL,1098,2012-2015,0-75+,2012,2015,4.070658022,False
+Mumbai,Maharashtra,Male,Malignant Imn.Prol D,1,2012-2015,0-75+,2012,2015,0.0037073388180000003,False
+Mumbai,Maharashtra,Male,Multiple Myeloma,354,2012-2015,0-75+,2012,2015,1.312397942,False
+Mumbai,Maharashtra,Male,Lymphoid Leukaemia,461,2012-2015,0-75+,2012,2015,1.709083195,False
+Mumbai,Maharashtra,Male,Myeloid Leukaemia,491,2012-2015,0-75+,2012,2015,1.8203033600000003,False
+Mumbai,Maharashtra,Male,Leukaemia Uns,215,2012-2015,0-75+,2012,2015,0.7970778459,False
+Mumbai,Maharashtra,Male,"CMD, O&U, LHM",4,2012-2015,0-75+,2012,2015,0.01482935527,True
+Mumbai,Maharashtra,Male,Other and Unspecified,1211,2012-2015,0-75+,2012,2015,4.489587309,True
+Mumbai,Maharashtra,Female,Lip,58,2012-2015,0-75+,2012,2015,0.2484843526,False
+Mumbai,Maharashtra,Female,Tongue,500,2012-2015,0-75+,2012,2015,2.142106488,False
+Mumbai,Maharashtra,Female,Mouth,918,2012-2015,0-75+,2012,2015,3.9329075110000002,False
+Mumbai,Maharashtra,Female,Salivary Gland,69,2012-2015,0-75+,2012,2015,0.2956106953,False
+Mumbai,Maharashtra,Female,Tonsil,41,2012-2015,0-75+,2012,2015,0.175652732,False
+Mumbai,Maharashtra,Female,Oth. Oropharynx,51,2012-2015,0-75+,2012,2015,0.21849486170000001,False
+Mumbai,Maharashtra,Female,Nasopharynx,41,2012-2015,0-75+,2012,2015,0.175652732,False
+Mumbai,Maharashtra,Female,Hypopharynx,169,2012-2015,0-75+,2012,2015,0.7240319928000001,False
+Mumbai,Maharashtra,Female,Pharynx Unspecified,54,2012-2015,0-75+,2012,2015,0.2313475007,False
+Mumbai,Maharashtra,Female,Oesophagus,742,2012-2015,0-75+,2012,2015,3.1788860280000004,False
+Mumbai,Maharashtra,Female,Stomach,673,2012-2015,0-75+,2012,2015,2.8832753319999997,False
+Mumbai,Maharashtra,Female,Small Intestine,84,2012-2015,0-75+,2012,2015,0.3598738899,False
+Mumbai,Maharashtra,Female,Colon,794,2012-2015,0-75+,2012,2015,3.401665102,False
+Mumbai,Maharashtra,Female,Rectum,548,2012-2015,0-75+,2012,2015,2.34774871,False
+Mumbai,Maharashtra,Female,Anus and Anal Canal,66,2012-2015,0-75+,2012,2015,0.2827580564,False
+Mumbai,Maharashtra,Female,Liver,777,2012-2015,0-75+,2012,2015,3.3288334820000003,False
+Mumbai,Maharashtra,Female,Gallbladder etc,816,2012-2015,0-75+,2012,2015,3.495917788,False
+Mumbai,Maharashtra,Female,Pancreas,519,2012-2015,0-75+,2012,2015,2.223506534,False
+Mumbai,Maharashtra,Female,"Nose, Sinus, etc",65,2012-2015,0-75+,2012,2015,0.27847384340000003,False
+Mumbai,Maharashtra,Female,Larynx,147,2012-2015,0-75+,2012,2015,0.6297793073,False
+Mumbai,Maharashtra,Female,Lung etc.,1390,2012-2015,0-75+,2012,2015,5.955056035,False
+Mumbai,Maharashtra,Female,Other Thoracic Organs,22,2012-2015,0-75+,2012,2015,0.09425268545,False
+Mumbai,Maharashtra,Female,Bone,221,2012-2015,0-75+,2012,2015,0.9468110675000001,False
+Mumbai,Maharashtra,Female,Melanoma of Skin,36,2012-2015,0-75+,2012,2015,0.1542316671,False
+Mumbai,Maharashtra,Female,Other Skin,261,2012-2015,0-75+,2012,2015,1.1181795860000001,False
+Mumbai,Maharashtra,Female,Mesothelioma,0,2012-2015,0-75+,2012,2015,0.0,False
+Mumbai,Maharashtra,Female,Kaposi Sarcoma,0,2012-2015,0-75+,2012,2015,0.0,False
+Mumbai,Maharashtra,Female,Conn. and Soft Tissue,275,2012-2015,0-75+,2012,2015,1.178158568,False
+Mumbai,Maharashtra,Female,Breast,8226,2012-2015,0-75+,2012,2015,35.24193593,False
+Mumbai,Maharashtra,Female,Vulva,72,2012-2015,0-75+,2012,2015,0.3084633342,False
+Mumbai,Maharashtra,Female,Vagina,135,2012-2015,0-75+,2012,2015,0.5783687516,False
+Mumbai,Maharashtra,Female,Cervix Uteri,1985,2012-2015,0-75+,2012,2015,8.504162756000001,False
+Mumbai,Maharashtra,Female,Corpus Uteri,1019,2012-2015,0-75+,2012,2015,4.365613022,False
+Mumbai,Maharashtra,Female,Uterus Unspecified,156,2012-2015,0-75+,2012,2015,0.6683372241,False
+Mumbai,Maharashtra,Female,Ovary etc,1736,2012-2015,0-75+,2012,2015,7.437393725,False
+Mumbai,Maharashtra,Female,Other Female Genital,30,2012-2015,0-75+,2012,2015,0.1285263893,False
+Mumbai,Maharashtra,Female,Placenta,17,2012-2015,0-75+,2012,2015,0.07283162057999999,False
+Mumbai,Maharashtra,Female,Kidney etc.,271,2012-2015,0-75+,2012,2015,1.161021716,False
+Mumbai,Maharashtra,Female,Renal Pelvis,0,2012-2015,0-75+,2012,2015,0.0,False
+Mumbai,Maharashtra,Female,Ureter,4,2012-2015,0-75+,2012,2015,0.0171368519,False
+Mumbai,Maharashtra,Female,Bladder,261,2012-2015,0-75+,2012,2015,1.1181795860000001,False
+Mumbai,Maharashtra,Female,Uns. Urinary Organ,3,2012-2015,0-75+,2012,2015,0.012852638929999998,False
+Mumbai,Maharashtra,Female,Eye,21,2012-2015,0-75+,2012,2015,0.08996847247999999,False
+Mumbai,Maharashtra,Female,"Brain, Nervous System",572,2012-2015,0-75+,2012,2015,2.450569822,False
+Mumbai,Maharashtra,Female,Thyroid,606,2012-2015,0-75+,2012,2015,2.596233063,False
+Mumbai,Maharashtra,Female,Adrenal Gland,16,2012-2015,0-75+,2012,2015,0.0685474076,False
+Mumbai,Maharashtra,Female,Hodgkins Disease,176,2012-2015,0-75+,2012,2015,0.7540214836,False
+Mumbai,Maharashtra,Female,NHL,750,2012-2015,0-75+,2012,2015,3.2131597309999997,False
+Mumbai,Maharashtra,Female,Malignant Imn.Prol D,1,2012-2015,0-75+,2012,2015,0.004284212975,False
+Mumbai,Maharashtra,Female,Multiple Myeloma,269,2012-2015,0-75+,2012,2015,1.15245329,False
+Mumbai,Maharashtra,Female,Lymphoid Leukaemia,233,2012-2015,0-75+,2012,2015,0.9982216232,False
+Mumbai,Maharashtra,Female,Myeloid Leukaemia,376,2012-2015,0-75+,2012,2015,1.610864079,False
+Mumbai,Maharashtra,Female,Leukaemia Uns,176,2012-2015,0-75+,2012,2015,0.7540214836,False
+Mumbai,Maharashtra,Female,"CMD, O&U, LHM",2,2012-2015,0-75+,2012,2015,0.00856842595,True
+Mumbai,Maharashtra,Female,Other and Unspecified,1008,2012-2015,0-75+,2012,2015,4.318486678999999,True
+Patiala,Punjab,Male,Lip,16,2012-2016,0-75+,2012,2016,0.3014555404,False
+Patiala,Punjab,Male,Tongue,244,2012-2016,0-75+,2012,2016,4.597196991000001,False
+Patiala,Punjab,Male,Mouth,238,2012-2016,0-75+,2012,2016,4.484151163,False
+Patiala,Punjab,Male,Salivary Gland,37,2012-2016,0-75+,2012,2016,0.6971159372,False
+Patiala,Punjab,Male,Tonsil,66,2012-2016,0-75+,2012,2016,1.243504104,False
+Patiala,Punjab,Male,Oth. Oropharynx,20,2012-2016,0-75+,2012,2016,0.3768194255,False
+Patiala,Punjab,Male,Nasopharynx,27,2012-2016,0-75+,2012,2016,0.5087062244,False
+Patiala,Punjab,Male,Hypopharynx,79,2012-2016,0-75+,2012,2016,1.488436731,False
+Patiala,Punjab,Male,Pharynx Unspecified,19,2012-2016,0-75+,2012,2016,0.3579784542,False
+Patiala,Punjab,Male,Oesophagus,570,2012-2016,0-75+,2012,2016,10.73935363,False
+Patiala,Punjab,Male,Stomach,143,2012-2016,0-75+,2012,2016,2.694258892,False
+Patiala,Punjab,Male,Small Intestine,22,2012-2016,0-75+,2012,2016,0.414501368,False
+Patiala,Punjab,Male,Colon,121,2012-2016,0-75+,2012,2016,2.279757524,False
+Patiala,Punjab,Male,Rectum,86,2012-2016,0-75+,2012,2016,1.62032353,False
+Patiala,Punjab,Male,Anus and Anal Canal,46,2012-2016,0-75+,2012,2016,0.8666846786000001,False
+Patiala,Punjab,Male,Liver,197,2012-2016,0-75+,2012,2016,3.711671341,False
+Patiala,Punjab,Male,Gallbladder etc,83,2012-2016,0-75+,2012,2016,1.563800616,False
+Patiala,Punjab,Male,Pancreas,59,2012-2016,0-75+,2012,2016,1.111617305,False
+Patiala,Punjab,Male,"Nose, Sinus, etc",12,2012-2016,0-75+,2012,2016,0.2260916553,False
+Patiala,Punjab,Male,Larynx,204,2012-2016,0-75+,2012,2016,3.8435581400000003,False
+Patiala,Punjab,Male,Lung etc.,374,2012-2016,0-75+,2012,2016,7.046523257,False
+Patiala,Punjab,Male,Other Thoracic Organs,8,2012-2016,0-75+,2012,2016,0.1507277702,False
+Patiala,Punjab,Male,Bone,54,2012-2016,0-75+,2012,2016,1.017412449,False
+Patiala,Punjab,Male,Melanoma of Skin,78,2012-2016,0-75+,2012,2016,1.469595759,False
+Patiala,Punjab,Male,Other Skin,36,2012-2016,0-75+,2012,2016,0.6782749659,False
+Patiala,Punjab,Male,Mesothelioma,0,2012-2016,0-75+,2012,2016,0.0,False
+Patiala,Punjab,Male,Kaposi Sarcoma,0,2012-2016,0-75+,2012,2016,0.0,False
+Patiala,Punjab,Male,Conn. and Soft Tissue,43,2012-2016,0-75+,2012,2016,0.8101617648,False
+Patiala,Punjab,Male,Breast,78,2012-2016,0-75+,2012,2016,1.469595759,False
+Patiala,Punjab,Male,Penis,73,2012-2016,0-75+,2012,2016,1.375390903,False
+Patiala,Punjab,Male,Prostate,340,2012-2016,0-75+,2012,2016,6.405930233,False
+Patiala,Punjab,Male,Testis,49,2012-2016,0-75+,2012,2016,0.9232075925,False
+Patiala,Punjab,Male,Other Male Genital,3,2012-2016,0-75+,2012,2016,0.05652291382,False
+Patiala,Punjab,Male,Kidney etc.,87,2012-2016,0-75+,2012,2016,1.639164501,False
+Patiala,Punjab,Male,Renal Pelvis,0,2012-2016,0-75+,2012,2016,0.0,False
+Patiala,Punjab,Male,Ureter,0,2012-2016,0-75+,2012,2016,0.0,False
+Patiala,Punjab,Male,Bladder,197,2012-2016,0-75+,2012,2016,3.711671341,False
+Patiala,Punjab,Male,Uns. Urinary Organ,0,2012-2016,0-75+,2012,2016,0.0,False
+Patiala,Punjab,Male,Eye,15,2012-2016,0-75+,2012,2016,0.28261456910000005,False
+Patiala,Punjab,Male,"Brain, Nervous System",198,2012-2016,0-75+,2012,2016,3.7305123119999997,False
+Patiala,Punjab,Male,Thyroid,26,2012-2016,0-75+,2012,2016,0.4898652531,False
+Patiala,Punjab,Male,Adrenal Gland,8,2012-2016,0-75+,2012,2016,0.1507277702,False
+Patiala,Punjab,Male,Hodgkins Disease,39,2012-2016,0-75+,2012,2016,0.7347978797,False
+Patiala,Punjab,Male,NHL,143,2012-2016,0-75+,2012,2016,2.694258892,False
+Patiala,Punjab,Male,Malignant Imn.Prol D,0,2012-2016,0-75+,2012,2016,0.0,False
+Patiala,Punjab,Male,Multiple Myeloma,69,2012-2016,0-75+,2012,2016,1.300027018,False
+Patiala,Punjab,Male,Lymphoid Leukaemia,141,2012-2016,0-75+,2012,2016,2.65657695,False
+Patiala,Punjab,Male,Myeloid Leukaemia,199,2012-2016,0-75+,2012,2016,3.749353284,False
+Patiala,Punjab,Male,Leukaemia Uns,27,2012-2016,0-75+,2012,2016,0.5087062244,False
+Patiala,Punjab,Male,"CMD, O&U, LHM",20,2012-2016,0-75+,2012,2016,0.3768194255,True
+Patiala,Punjab,Male,Other and Unspecified,800,2012-2016,0-75+,2012,2016,15.072777019999998,True
+Patiala,Punjab,Female,Lip,3,2012-2016,0-75+,2012,2016,0.06305863381,False
+Patiala,Punjab,Female,Tongue,56,2012-2016,0-75+,2012,2016,1.177094498,False
+Patiala,Punjab,Female,Mouth,63,2012-2016,0-75+,2012,2016,1.32423131,False
+Patiala,Punjab,Female,Salivary Gland,16,2012-2016,0-75+,2012,2016,0.3363127137,False
+Patiala,Punjab,Female,Tonsil,9,2012-2016,0-75+,2012,2016,0.1891759014,False
+Patiala,Punjab,Female,Oth. Oropharynx,5,2012-2016,0-75+,2012,2016,0.10509772299999999,False
+Patiala,Punjab,Female,Nasopharynx,15,2012-2016,0-75+,2012,2016,0.315293169,False
+Patiala,Punjab,Female,Hypopharynx,29,2012-2016,0-75+,2012,2016,0.6095667935,False
+Patiala,Punjab,Female,Pharynx Unspecified,8,2012-2016,0-75+,2012,2016,0.1681563568,False
+Patiala,Punjab,Female,Oesophagus,392,2012-2016,0-75+,2012,2016,8.239661484,False
+Patiala,Punjab,Female,Stomach,100,2012-2016,0-75+,2012,2016,2.10195446,False
+Patiala,Punjab,Female,Small Intestine,18,2012-2016,0-75+,2012,2016,0.3783518029,False
+Patiala,Punjab,Female,Colon,73,2012-2016,0-75+,2012,2016,1.5344267560000002,False
+Patiala,Punjab,Female,Rectum,77,2012-2016,0-75+,2012,2016,1.618504934,False
+Patiala,Punjab,Female,Anus and Anal Canal,16,2012-2016,0-75+,2012,2016,0.3363127137,False
+Patiala,Punjab,Female,Liver,80,2012-2016,0-75+,2012,2016,1.6815635679999998,False
+Patiala,Punjab,Female,Gallbladder etc,209,2012-2016,0-75+,2012,2016,4.393084822,False
+Patiala,Punjab,Female,Pancreas,50,2012-2016,0-75+,2012,2016,1.05097723,False
+Patiala,Punjab,Female,"Nose, Sinus, etc",10,2012-2016,0-75+,2012,2016,0.21019544599999998,False
+Patiala,Punjab,Female,Larynx,44,2012-2016,0-75+,2012,2016,0.9248599624999999,False
+Patiala,Punjab,Female,Lung etc.,134,2012-2016,0-75+,2012,2016,2.816618977,False
+Patiala,Punjab,Female,Other Thoracic Organs,6,2012-2016,0-75+,2012,2016,0.1261172676,False
+Patiala,Punjab,Female,Bone,43,2012-2016,0-75+,2012,2016,0.9038404179,False
+Patiala,Punjab,Female,Melanoma of Skin,48,2012-2016,0-75+,2012,2016,1.008938141,False
+Patiala,Punjab,Female,Other Skin,29,2012-2016,0-75+,2012,2016,0.6095667935,False
+Patiala,Punjab,Female,Mesothelioma,0,2012-2016,0-75+,2012,2016,0.0,False
+Patiala,Punjab,Female,Kaposi Sarcoma,0,2012-2016,0-75+,2012,2016,0.0,False
+Patiala,Punjab,Female,Conn. and Soft Tissue,22,2012-2016,0-75+,2012,2016,0.4624299813,False
+Patiala,Punjab,Female,Breast,1825,2012-2016,0-75+,2012,2016,38.3606689,False
+Patiala,Punjab,Female,Vulva,14,2012-2016,0-75+,2012,2016,0.2942736244,False
+Patiala,Punjab,Female,Vagina,15,2012-2016,0-75+,2012,2016,0.315293169,False
+Patiala,Punjab,Female,Cervix Uteri,670,2012-2016,0-75+,2012,2016,14.08309488,False
+Patiala,Punjab,Female,Corpus Uteri,167,2012-2016,0-75+,2012,2016,3.510263949,False
+Patiala,Punjab,Female,Uterus Unspecified,109,2012-2016,0-75+,2012,2016,2.291130362,False
+Patiala,Punjab,Female,Ovary etc,317,2012-2016,0-75+,2012,2016,6.663195639,False
+Patiala,Punjab,Female,Other Female Genital,4,2012-2016,0-75+,2012,2016,0.08407817841,False
+Patiala,Punjab,Female,Placenta,2,2012-2016,0-75+,2012,2016,0.04203908921,False
+Patiala,Punjab,Female,Kidney etc.,59,2012-2016,0-75+,2012,2016,1.240153132,False
+Patiala,Punjab,Female,Renal Pelvis,0,2012-2016,0-75+,2012,2016,0.0,False
+Patiala,Punjab,Female,Ureter,2,2012-2016,0-75+,2012,2016,0.04203908921,False
+Patiala,Punjab,Female,Bladder,64,2012-2016,0-75+,2012,2016,1.345250855,False
+Patiala,Punjab,Female,Uns. Urinary Organ,0,2012-2016,0-75+,2012,2016,0.0,False
+Patiala,Punjab,Female,Eye,10,2012-2016,0-75+,2012,2016,0.21019544599999998,False
+Patiala,Punjab,Female,"Brain, Nervous System",102,2012-2016,0-75+,2012,2016,2.1439935500000002,False
+Patiala,Punjab,Female,Thyroid,43,2012-2016,0-75+,2012,2016,0.9038404179,False
+Patiala,Punjab,Female,Adrenal Gland,4,2012-2016,0-75+,2012,2016,0.08407817841,False
+Patiala,Punjab,Female,Hodgkins Disease,19,2012-2016,0-75+,2012,2016,0.39937134750000003,False
+Patiala,Punjab,Female,NHL,93,2012-2016,0-75+,2012,2016,1.954817648,False
+Patiala,Punjab,Female,Malignant Imn.Prol D,0,2012-2016,0-75+,2012,2016,0.0,False
+Patiala,Punjab,Female,Multiple Myeloma,53,2012-2016,0-75+,2012,2016,1.114035864,False
+Patiala,Punjab,Female,Lymphoid Leukaemia,72,2012-2016,0-75+,2012,2016,1.5134072109999999,False
+Patiala,Punjab,Female,Myeloid Leukaemia,150,2012-2016,0-75+,2012,2016,3.15293169,False
+Patiala,Punjab,Female,Leukaemia Uns,23,2012-2016,0-75+,2012,2016,0.4834495259,False
+Patiala,Punjab,Female,"CMD, O&U, LHM",12,2012-2016,0-75+,2012,2016,0.2522345352,True
+Patiala,Punjab,Female,Other and Unspecified,690,2012-2016,0-75+,2012,2016,14.50348578,True
+Thiruvananthapuram,Kerala,Male,Lip,36,2012-2016,0-75+,2012,2016,0.45408133980000004,False
+Thiruvananthapuram,Kerala,Male,Tongue,650,2012-2016,0-75+,2012,2016,8.198690857999999,False
+Thiruvananthapuram,Kerala,Male,Mouth,684,2012-2016,0-75+,2012,2016,8.627545457,False
+Thiruvananthapuram,Kerala,Male,Salivary Gland,85,2012-2016,0-75+,2012,2016,1.072136497,False
+Thiruvananthapuram,Kerala,Male,Tonsil,58,2012-2016,0-75+,2012,2016,0.731575492,False
+Thiruvananthapuram,Kerala,Male,Oth. Oropharynx,211,2012-2016,0-75+,2012,2016,2.6614211859999997,False
+Thiruvananthapuram,Kerala,Male,Nasopharynx,59,2012-2016,0-75+,2012,2016,0.7441888625,False
+Thiruvananthapuram,Kerala,Male,Hypopharynx,166,2012-2016,0-75+,2012,2016,2.093819511,False
+Thiruvananthapuram,Kerala,Male,Pharynx Unspecified,13,2012-2016,0-75+,2012,2016,0.16397381719999998,False
+Thiruvananthapuram,Kerala,Male,Oesophagus,398,2012-2016,0-75+,2012,2016,5.020121479,False
+Thiruvananthapuram,Kerala,Male,Stomach,482,2012-2016,0-75+,2012,2016,6.079644606,False
+Thiruvananthapuram,Kerala,Male,Small Intestine,32,2012-2016,0-75+,2012,2016,0.4036278576,False
+Thiruvananthapuram,Kerala,Male,Colon,467,2012-2016,0-75+,2012,2016,5.890444047,False
+Thiruvananthapuram,Kerala,Male,Rectum,578,2012-2016,0-75+,2012,2016,7.290528179000001,False
+Thiruvananthapuram,Kerala,Male,Anus and Anal Canal,29,2012-2016,0-75+,2012,2016,0.365787746,False
+Thiruvananthapuram,Kerala,Male,Liver,626,2012-2016,0-75+,2012,2016,7.895969965000001,False
+Thiruvananthapuram,Kerala,Male,Gallbladder etc,138,2012-2016,0-75+,2012,2016,1.740645136,False
+Thiruvananthapuram,Kerala,Male,Pancreas,266,2012-2016,0-75+,2012,2016,3.3551565670000003,False
+Thiruvananthapuram,Kerala,Male,"Nose, Sinus, etc",52,2012-2016,0-75+,2012,2016,0.6558952687,False
+Thiruvananthapuram,Kerala,Male,Larynx,556,2012-2016,0-75+,2012,2016,7.013034026000001,False
+Thiruvananthapuram,Kerala,Male,Lung etc.,1685,2012-2016,0-75+,2012,2016,21.25352938,False
+Thiruvananthapuram,Kerala,Male,Other Thoracic Organs,23,2012-2016,0-75+,2012,2016,0.2901075227,False
+Thiruvananthapuram,Kerala,Male,Bone,90,2012-2016,0-75+,2012,2016,1.13520335,False
+Thiruvananthapuram,Kerala,Male,Melanoma of Skin,46,2012-2016,0-75+,2012,2016,0.5802150454,False
+Thiruvananthapuram,Kerala,Male,Other Skin,254,2012-2016,0-75+,2012,2016,3.20379612,False
+Thiruvananthapuram,Kerala,Male,Mesothelioma,2,2012-2016,0-75+,2012,2016,0.0252267411,False
+Thiruvananthapuram,Kerala,Male,Kaposi Sarcoma,0,2012-2016,0-75+,2012,2016,0.0,False
+Thiruvananthapuram,Kerala,Male,Conn. and Soft Tissue,169,2012-2016,0-75+,2012,2016,2.131659623,False
+Thiruvananthapuram,Kerala,Male,Breast,105,2012-2016,0-75+,2012,2016,1.3244039079999999,False
+Thiruvananthapuram,Kerala,Male,Penis,49,2012-2016,0-75+,2012,2016,0.618055157,False
+Thiruvananthapuram,Kerala,Male,Prostate,945,2012-2016,0-75+,2012,2016,11.919635170000001,False
+Thiruvananthapuram,Kerala,Male,Testis,67,2012-2016,0-75+,2012,2016,0.8450958269,False
+Thiruvananthapuram,Kerala,Male,Other Male Genital,5,2012-2016,0-75+,2012,2016,0.06306685276,False
+Thiruvananthapuram,Kerala,Male,Kidney etc.,292,2012-2016,0-75+,2012,2016,3.683104201,False
+Thiruvananthapuram,Kerala,Male,Renal Pelvis,3,2012-2016,0-75+,2012,2016,0.037840111649999994,False
+Thiruvananthapuram,Kerala,Male,Ureter,5,2012-2016,0-75+,2012,2016,0.06306685276,False
+Thiruvananthapuram,Kerala,Male,Bladder,488,2012-2016,0-75+,2012,2016,6.1553248289999996,False
+Thiruvananthapuram,Kerala,Male,Uns. Urinary Organ,1,2012-2016,0-75+,2012,2016,0.01261337055,False
+Thiruvananthapuram,Kerala,Male,Eye,15,2012-2016,0-75+,2012,2016,0.18920055830000002,False
+Thiruvananthapuram,Kerala,Male,"Brain, Nervous System",264,2012-2016,0-75+,2012,2016,3.329929826,False
+Thiruvananthapuram,Kerala,Male,Thyroid,373,2012-2016,0-75+,2012,2016,4.704787216,False
+Thiruvananthapuram,Kerala,Male,Adrenal Gland,11,2012-2016,0-75+,2012,2016,0.1387470761,False
+Thiruvananthapuram,Kerala,Male,Hodgkins Disease,146,2012-2016,0-75+,2012,2016,1.8415521000000001,False
+Thiruvananthapuram,Kerala,Male,NHL,492,2012-2016,0-75+,2012,2016,6.205778311,False
+Thiruvananthapuram,Kerala,Male,Malignant Imn.Prol D,0,2012-2016,0-75+,2012,2016,0.0,False
+Thiruvananthapuram,Kerala,Male,Multiple Myeloma,358,2012-2016,0-75+,2012,2016,4.515586657,False
+Thiruvananthapuram,Kerala,Male,Lymphoid Leukaemia,165,2012-2016,0-75+,2012,2016,2.081206141,False
+Thiruvananthapuram,Kerala,Male,Myeloid Leukaemia,222,2012-2016,0-75+,2012,2016,2.800168262,False
+Thiruvananthapuram,Kerala,Male,Leukaemia Uns,54,2012-2016,0-75+,2012,2016,0.6811220098,False
+Thiruvananthapuram,Kerala,Male,"CMD, O&U, LHM",37,2012-2016,0-75+,2012,2016,0.4666947104,True
+Thiruvananthapuram,Kerala,Male,Other and Unspecified,1554,2012-2016,0-75+,2012,2016,19.601177840000002,True
+Thiruvananthapuram,Kerala,Female,Lip,26,2012-2016,0-75+,2012,2016,0.2990896058,False
+Thiruvananthapuram,Kerala,Female,Tongue,266,2012-2016,0-75+,2012,2016,3.059916736,False
+Thiruvananthapuram,Kerala,Female,Mouth,326,2012-2016,0-75+,2012,2016,3.7501235179999997,False
+Thiruvananthapuram,Kerala,Female,Salivary Gland,73,2012-2016,0-75+,2012,2016,0.8397515854,False
+Thiruvananthapuram,Kerala,Female,Tonsil,16,2012-2016,0-75+,2012,2016,0.184055142,False
+Thiruvananthapuram,Kerala,Female,Oth. Oropharynx,23,2012-2016,0-75+,2012,2016,0.2645792666,False
+Thiruvananthapuram,Kerala,Female,Nasopharynx,31,2012-2016,0-75+,2012,2016,0.3566068376,False
+Thiruvananthapuram,Kerala,Female,Hypopharynx,27,2012-2016,0-75+,2012,2016,0.3105930521,False
+Thiruvananthapuram,Kerala,Female,Pharynx Unspecified,1,2012-2016,0-75+,2012,2016,0.011503446379999999,False
+Thiruvananthapuram,Kerala,Female,Oesophagus,104,2012-2016,0-75+,2012,2016,1.1963584230000002,False
+Thiruvananthapuram,Kerala,Female,Stomach,191,2012-2016,0-75+,2012,2016,2.197158258,False
+Thiruvananthapuram,Kerala,Female,Small Intestine,24,2012-2016,0-75+,2012,2016,0.276082713,False
+Thiruvananthapuram,Kerala,Female,Colon,359,2012-2016,0-75+,2012,2016,4.129737249,False
+Thiruvananthapuram,Kerala,Female,Rectum,427,2012-2016,0-75+,2012,2016,4.911971602,False
+Thiruvananthapuram,Kerala,Female,Anus and Anal Canal,21,2012-2016,0-75+,2012,2016,0.24157237389999997,False
+Thiruvananthapuram,Kerala,Female,Liver,169,2012-2016,0-75+,2012,2016,1.944082437,False
+Thiruvananthapuram,Kerala,Female,Gallbladder etc,133,2012-2016,0-75+,2012,2016,1.529958368,False
+Thiruvananthapuram,Kerala,Female,Pancreas,184,2012-2016,0-75+,2012,2016,2.1166341330000003,False
+Thiruvananthapuram,Kerala,Female,"Nose, Sinus, etc",40,2012-2016,0-75+,2012,2016,0.460137855,False
+Thiruvananthapuram,Kerala,Female,Larynx,33,2012-2016,0-75+,2012,2016,0.3796137304,False
+Thiruvananthapuram,Kerala,Female,Lung etc.,545,2012-2016,0-75+,2012,2016,6.269378274,False
+Thiruvananthapuram,Kerala,Female,Other Thoracic Organs,21,2012-2016,0-75+,2012,2016,0.24157237389999997,False
+Thiruvananthapuram,Kerala,Female,Bone,60,2012-2016,0-75+,2012,2016,0.6902067825,False
+Thiruvananthapuram,Kerala,Female,Melanoma of Skin,47,2012-2016,0-75+,2012,2016,0.5406619796000001,False
+Thiruvananthapuram,Kerala,Female,Other Skin,204,2012-2016,0-75+,2012,2016,2.346703061,False
+Thiruvananthapuram,Kerala,Female,Mesothelioma,0,2012-2016,0-75+,2012,2016,0.0,False
+Thiruvananthapuram,Kerala,Female,Kaposi Sarcoma,0,2012-2016,0-75+,2012,2016,0.0,False
+Thiruvananthapuram,Kerala,Female,Conn. and Soft Tissue,140,2012-2016,0-75+,2012,2016,1.6104824930000001,False
+Thiruvananthapuram,Kerala,Female,Breast,4089,2012-2016,0-75+,2012,2016,47.03759223,False
+Thiruvananthapuram,Kerala,Female,Vulva,20,2012-2016,0-75+,2012,2016,0.2300689275,False
+Thiruvananthapuram,Kerala,Female,Vagina,41,2012-2016,0-75+,2012,2016,0.47164130140000005,False
+Thiruvananthapuram,Kerala,Female,Cervix Uteri,793,2012-2016,0-75+,2012,2016,9.122232975,False
+Thiruvananthapuram,Kerala,Female,Corpus Uteri,665,2012-2016,0-75+,2012,2016,7.649791839000001,False
+Thiruvananthapuram,Kerala,Female,Uterus Unspecified,84,2012-2016,0-75+,2012,2016,0.9662894955000001,False
+Thiruvananthapuram,Kerala,Female,Ovary etc,807,2012-2016,0-75+,2012,2016,9.283281225,False
+Thiruvananthapuram,Kerala,Female,Other Female Genital,6,2012-2016,0-75+,2012,2016,0.06902067825,False
+Thiruvananthapuram,Kerala,Female,Placenta,0,2012-2016,0-75+,2012,2016,0.0,False
+Thiruvananthapuram,Kerala,Female,Kidney etc.,103,2012-2016,0-75+,2012,2016,1.1848549769999999,False
+Thiruvananthapuram,Kerala,Female,Renal Pelvis,2,2012-2016,0-75+,2012,2016,0.02300689275,False
+Thiruvananthapuram,Kerala,Female,Ureter,4,2012-2016,0-75+,2012,2016,0.0460137855,False
+Thiruvananthapuram,Kerala,Female,Bladder,108,2012-2016,0-75+,2012,2016,1.242372209,False
+Thiruvananthapuram,Kerala,Female,Uns. Urinary Organ,0,2012-2016,0-75+,2012,2016,0.0,False
+Thiruvananthapuram,Kerala,Female,Eye,6,2012-2016,0-75+,2012,2016,0.06902067825,False
+Thiruvananthapuram,Kerala,Female,"Brain, Nervous System",220,2012-2016,0-75+,2012,2016,2.530758203,False
+Thiruvananthapuram,Kerala,Female,Thyroid,1553,2012-2016,0-75+,2012,2016,17.86485222,False
+Thiruvananthapuram,Kerala,Female,Adrenal Gland,13,2012-2016,0-75+,2012,2016,0.1495448029,False
+Thiruvananthapuram,Kerala,Female,Hodgkins Disease,84,2012-2016,0-75+,2012,2016,0.9662894955000001,False
+Thiruvananthapuram,Kerala,Female,NHL,343,2012-2016,0-75+,2012,2016,3.9456821069999997,False
+Thiruvananthapuram,Kerala,Female,Malignant Imn.Prol D,0,2012-2016,0-75+,2012,2016,0.0,False
+Thiruvananthapuram,Kerala,Female,Multiple Myeloma,262,2012-2016,0-75+,2012,2016,3.0139029500000003,False
+Thiruvananthapuram,Kerala,Female,Lymphoid Leukaemia,86,2012-2016,0-75+,2012,2016,0.9892963883,False
+Thiruvananthapuram,Kerala,Female,Myeloid Leukaemia,235,2012-2016,0-75+,2012,2016,2.703309898,False
+Thiruvananthapuram,Kerala,Female,Leukaemia Uns,35,2012-2016,0-75+,2012,2016,0.4026206231,False
+Thiruvananthapuram,Kerala,Female,"CMD, O&U, LHM",17,2012-2016,0-75+,2012,2016,0.1955585884,True
+Thiruvananthapuram,Kerala,Female,Other and Unspecified,1260,2012-2016,0-75+,2012,2016,14.49434243,True

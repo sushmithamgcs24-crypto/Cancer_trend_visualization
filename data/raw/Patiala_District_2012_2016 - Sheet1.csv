@@ -1,0 +1,107 @@
+City,Site of Cancer,Sex,Incident Cancer,Time-Frame,Cumulative Age Range,State,Fraction of Total Population
+Patiala District,Lip,Male,16,2012-2016,0-75+,Punjab,0.000003014555404
+Patiala District,Tongue,Male,244,2012-2016,0-75+,Punjab,0.00004597196991
+Patiala District,Mouth,Male,238,2012-2016,0-75+,Punjab,0.00004484151163
+Patiala District,Salivary Gland,Male,37,2012-2016,0-75+,Punjab,0.000006971159372
+Patiala District,Tonsil,Male,66,2012-2016,0-75+,Punjab,0.00001243504104
+Patiala District,Oth. Oropharynx,Male,20,2012-2016,0-75+,Punjab,0.000003768194255
+Patiala District,Nasopharynx,Male,27,2012-2016,0-75+,Punjab,0.000005087062244
+Patiala District,Hypopharynx,Male,79,2012-2016,0-75+,Punjab,0.00001488436731
+Patiala District,Pharynx Unspecified,Male,19,2012-2016,0-75+,Punjab,0.000003579784542
+Patiala District,Oseophagus,Male,570,2012-2016,0-75+,Punjab,0.0001073935363
+Patiala District,Stomach,Male,143,2012-2016,0-75+,Punjab,0.00002694258892
+Patiala District,Small Intenstine,Male,22,2012-2016,0-75+,Punjab,0.00000414501368
+Patiala District,Colon,Male,121,2012-2016,0-75+,Punjab,0.00002279757524
+Patiala District,Rectum,Male,86,2012-2016,0-75+,Punjab,0.0000162032353
+Patiala District,Anus and Anal Canal,Male,46,2012-2016,0-75+,Punjab,0.000008666846786
+Patiala District,Liver,Male,197,2012-2016,0-75+,Punjab,0.00003711671341
+Patiala District,Gallbladder etc,Male,83,2012-2016,0-75+,Punjab,0.00001563800616
+Patiala District,Pancreas,Male,59,2012-2016,0-75+,Punjab,0.00001111617305
+Patiala District,"Nose, Sinus, etc ",Male,12,2012-2016,0-75+,Punjab,0.000002260916553
+Patiala District,Larynx,Male,204,2012-2016,0-75+,Punjab,0.0000384355814
+Patiala District,Lung etc.,Male,374,2012-2016,0-75+,Punjab,0.00007046523257
+Patiala District,Other Thoracic Organs,Male,8,2012-2016,0-75+,Punjab,0.000001507277702
+Patiala District,Bone,Male,54,2012-2016,0-75+,Punjab,0.00001017412449
+Patiala District,Melanoma of Skin,Male,78,2012-2016,0-75+,Punjab,0.00001469595759
+Patiala District,Other Skin,Male,36,2012-2016,0-75+,Punjab,0.000006782749659
+Patiala District,Mesothelioma,Male,0,2012-2016,0-75+,Punjab,0
+Patiala District,Kaposi Sarcoma,Male,0,2012-2016,0-75+,Punjab,0
+Patiala District,Conn. and Soft Tissue,Male,43,2012-2016,0-75+,Punjab,0.000008101617648
+Patiala District,Breast,Male,78,2012-2016,0-75+,Punjab,0.00001469595759
+Patiala District,Penis,Male,73,2012-2016,0-75+,Punjab,0.00001375390903
+Patiala District,Prostate,Male,340,2012-2016,0-75+,Punjab,0.00006405930233
+Patiala District,Testis,Male,49,2012-2016,0-75+,Punjab,0.000009232075925
+Patiala District,Other Male Genital,Male,3,2012-2016,0-75+,Punjab,0.0000005652291382
+Patiala District,Kidney etc.,Male,87,2012-2016,0-75+,Punjab,0.00001639164501
+Patiala District,Renal Pelvis,Male,0,2012-2016,0-75+,Punjab,0
+Patiala District,Ureter,Male,0,2012-2016,0-75+,Punjab,0
+Patiala District,Bladder,Male,197,2012-2016,0-75+,Punjab,0.00003711671341
+Patiala District,Uns. Urinary Organ,Male,0,2012-2016,0-75+,Punjab,0
+Patiala District,Eye,Male,15,2012-2016,0-75+,Punjab,0.000002826145691
+Patiala District,"Brain, Nervous System",Male,198,2012-2016,0-75+,Punjab,0.00003730512312
+Patiala District,Thyroid,Male,26,2012-2016,0-75+,Punjab,0.000004898652531
+Patiala District,Adrenal Gland,Male,8,2012-2016,0-75+,Punjab,0.000001507277702
+Patiala District,Hodgkins Disease,Male,39,2012-2016,0-75+,Punjab,0.000007347978797
+Patiala District,NHL,Male,143,2012-2016,0-75+,Punjab,0.00002694258892
+Patiala District,Malignant Imn.Prol D,Male,0,2012-2016,0-75+,Punjab,0
+Patiala District,Multiple Myeloma,Male,69,2012-2016,0-75+,Punjab,0.00001300027018
+Patiala District,Lymphoid Leukaemia,Male,141,2012-2016,0-75+,Punjab,0.0000265657695
+Patiala District,Myeloid Leukaemia,Male,199,2012-2016,0-75+,Punjab,0.00003749353284
+Patiala District,Leukaemia Uns,Male,27,2012-2016,0-75+,Punjab,0.000005087062244
+Patiala District,"CMD, O&U, LHM",Male,20,2012-2016,0-75+,Punjab,0.000003768194255
+Patiala District,Other and Unspecified,Male,800,2012-2016,0-75+,Punjab,0.0001507277702
+Patiala District,Lip,Female,3,2012-2016,0-75+,Punjab,0.0000006305863381
+Patiala District,Tongue,Female,56,2012-2016,0-75+,Punjab,0.00001177094498
+Patiala District,Mouth,Female,63,2012-2016,0-75+,Punjab,0.0000132423131
+Patiala District,Salivary Gland,Female,16,2012-2016,0-75+,Punjab,0.000003363127137
+Patiala District,Tonsil,Female,9,2012-2016,0-75+,Punjab,0.000001891759014
+Patiala District,Oth. Oropharynx,Female,5,2012-2016,0-75+,Punjab,0.00000105097723
+Patiala District,Nasopharynx,Female,15,2012-2016,0-75+,Punjab,0.00000315293169
+Patiala District,Hypopharynx,Female,29,2012-2016,0-75+,Punjab,0.000006095667935
+Patiala District,Pharynx Unspecified,Female,8,2012-2016,0-75+,Punjab,0.000001681563568
+Patiala District,Oesophagus,Female,392,2012-2016,0-75+,Punjab,0.00008239661484
+Patiala District,Stomach,Female,100,2012-2016,0-75+,Punjab,0.0000210195446
+Patiala District,Small Intenstine,Female,18,2012-2016,0-75+,Punjab,0.000003783518029
+Patiala District,Colon,Female,73,2012-2016,0-75+,Punjab,0.00001534426756
+Patiala District,Rectum,Female,77,2012-2016,0-75+,Punjab,0.00001618504934
+Patiala District,Anus and Anal Canal,Female,16,2012-2016,0-75+,Punjab,0.000003363127137
+Patiala District,Liver,Female,80,2012-2016,0-75+,Punjab,0.00001681563568
+Patiala District,Gallbladder etc,Female,209,2012-2016,0-75+,Punjab,0.00004393084822
+Patiala District,Pancreas,Female,50,2012-2016,0-75+,Punjab,0.0000105097723
+Patiala District,"Nose, Sinus, etc ",Female,10,2012-2016,0-75+,Punjab,0.00000210195446
+Patiala District,Larynx,Female,44,2012-2016,0-75+,Punjab,0.000009248599625
+Patiala District,Lung etc.,Female,134,2012-2016,0-75+,Punjab,0.00002816618977
+Patiala District,Other Thoracic Organs,Female,6,2012-2016,0-75+,Punjab,0.000001261172676
+Patiala District,Bone,Female,43,2012-2016,0-75+,Punjab,0.000009038404179
+Patiala District,Melanoma of Skin,Female,48,2012-2016,0-75+,Punjab,0.00001008938141
+Patiala District,Other skin,Female,29,2012-2016,0-75+,Punjab,0.000006095667935
+Patiala District,Mesothelioma,Female,0,2012-2016,0-75+,Punjab,0
+Patiala District,Kaposi Sarcoma,Female,0,2012-2016,0-75+,Punjab,0
+Patiala District,Conn. and Soft Tissue,Female,22,2012-2016,0-75+,Punjab,0.000004624299813
+Patiala District,Breast,Female,1825,2012-2016,0-75+,Punjab,0.000383606689
+Patiala District,Vulva,Female,14,2012-2016,0-75+,Punjab,0.000002942736244
+Patiala District,Vagina,Female,15,2012-2016,0-75+,Punjab,0.00000315293169
+Patiala District,Cervix Uteri,Female,670,2012-2016,0-75+,Punjab,0.0001408309488
+Patiala District,Corpus Uteri,Female,167,2012-2016,0-75+,Punjab,0.00003510263949
+Patiala District,Uterus Unspecified,Female,109,2012-2016,0-75+,Punjab,0.00002291130362
+Patiala District,Ovary etc,Female,317,2012-2016,0-75+,Punjab,0.00006663195639
+Patiala District,Other Female Genital ,Female,4,2012-2016,0-75+,Punjab,0.0000008407817841
+Patiala District,Placenta,Female,2,2012-2016,0-75+,Punjab,0.0000004203908921
+Patiala District,Kidney etc.,Female,59,2012-2016,0-75+,Punjab,0.00001240153132
+Patiala District,Renal Pelvis,Female,0,2012-2016,0-75+,Punjab,0
+Patiala District,Ureter,Female,2,2012-2016,0-75+,Punjab,0.0000004203908921
+Patiala District,Bladder,Female,64,2012-2016,0-75+,Punjab,0.00001345250855
+Patiala District,Uns. Urinary Organ,Female,0,2012-2016,0-75+,Punjab,0
+Patiala District,Eye,Female,10,2012-2016,0-75+,Punjab,0.00000210195446
+Patiala District,"Brain, Nervous System",Female,102,2012-2016,0-75+,Punjab,0.0000214399355
+Patiala District,Thyroid,Female,43,2012-2016,0-75+,Punjab,0.000009038404179
+Patiala District,Adrenal Gland,Female,4,2012-2016,0-75+,Punjab,0.0000008407817841
+Patiala District,Hodgkins Disease,Female,19,2012-2016,0-75+,Punjab,0.000003993713475
+Patiala District,NHL,Female,93,2012-2016,0-75+,Punjab,0.00001954817648
+Patiala District,Malignant Imn.Prol D,Female,0,2012-2016,0-75+,Punjab,0
+Patiala District,Multiple Myeloma,Female,53,2012-2016,0-75+,Punjab,0.00001114035864
+Patiala District,Lymphoid Leukaemia,Female,72,2012-2016,0-75+,Punjab,0.00001513407211
+Patiala District,Myeloid Leukaemia,Female,150,2012-2016,0-75+,Punjab,0.0000315293169
+Patiala District,Leukaemia Uns,Female,23,2012-2016,0-75+,Punjab,0.000004834495259
+Patiala District,"CMD, O&U, LHM",Female,12,2012-2016,0-75+,Punjab,0.000002522345352
+Patiala District,Other and Unspecified,Female,690,2012-2016,0-75+,Punjab,0.0001450348578

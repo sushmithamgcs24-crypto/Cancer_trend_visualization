@@ -1,0 +1,5 @@
+# Large raw data is not committed. Download it from the Kaggle links in README.md.
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

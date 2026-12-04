@@ -1,0 +1,17 @@
+obj2_yearly: {'chi2': np.float64(8.8844), 'p': np.float64(0.44801289946083755), 'min': np.int64(4881), 'max': np.int64(5094)}
+obj4_gender: {'chi2': np.float64(9.530043610165682), 'p': np.float64(0.795672894375079), 'cramers_v': np.float64(0.009762194225769984)}
+obj6_survival: {'kruskal_H': np.float64(2.733830218811529), 'kruskal_p': np.float64(0.6033078729984223), 'spearman_rho': np.float64(-0.003004517544227133), 'spearman_p': np.float64(0.5017013081993021), 'stage_means': {'Stage 0': 5.02, 'Stage I': 5.01, 'Stage II': 5.0, 'Stage III': 5.04, 'Stage IV': 4.97}}
+obj7_risk: {'max_abs_r': 0.007424559674560308}
+obj8_gdp: (np.float64(-0.01818181818181818), np.float64(0.9602404181286242))
+obj9_le_male: (np.float64(-0.2606060606060606), np.float64(0.46708905438634024))
+obj9_le_female: (np.float64(-0.19999999999999998), np.float64(0.5795840000000002))
+
+obj10 weather correlations:
+           variable  spearman_rho  p_value  n
+temperature_celsius         0.176    0.627 10
+           humidity        -0.127    0.726 10
+  air_quality_PM2.5        -0.115    0.751 10
+   air_quality_PM10        -0.152    0.676 10
+          precip_mm        -0.830    0.003 10
+           wind_kph         0.188    0.603 10
+           uv_index         0.527    0.117 10

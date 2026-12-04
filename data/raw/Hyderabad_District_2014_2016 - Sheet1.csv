@@ -1,0 +1,107 @@
+City,Site of Cancer,Sex,Incident Cancer,Time-Frame,Cumulative Age Range
+Hyderabad District,Lip,Male,40,2014-2016,0-75+
+Hyderabad District,Tongue,Male,405,2014-2016,0-75+
+Hyderabad District,Mouth,Male,682,2014-2016,0-75+
+Hyderabad District,Salivary Gland,Male,33,2014-2016,0-75+
+Hyderabad District,Tonsil,Male,26,2014-2016,0-75+
+Hyderabad District,Oth. Oropharynx,Male,29,2014-2016,0-75+
+Hyderabad District,Nasopharynx,Male,26,2014-2016,0-75+
+Hyderabad District,Hypopharynx,Male,84,2014-2016,0-75+
+Hyderabad District,Pharynx Unspecified,Male,4,2014-2016,0-75+
+Hyderabad District,Oseophagus,Male,146,2014-2016,0-75+
+Hyderabad District,Stomach,Male,291,2014-2016,0-75+
+Hyderabad District,Small Intenstine,Male,21,2014-2016,0-75+
+Hyderabad District,Colon,Male,193,2014-2016,0-75+
+Hyderabad District,Rectum,Male,217,2014-2016,0-75+
+Hyderabad District,Anus and Anal Canal,Male,44,2014-2016,0-75+
+Hyderabad District,Liver,Male,136,2014-2016,0-75+
+Hyderabad District,Gallbladder etc,Male,76,2014-2016,0-75+
+Hyderabad District,Pancreas,Male,82,2014-2016,0-75+
+Hyderabad District,"Nose, Sinus, etc ",Male,32,2014-2016,0-75+
+Hyderabad District,Larynx,Male,133,2014-2016,0-75+
+Hyderabad District,Lung etc.,Male,561,2014-2016,0-75+
+Hyderabad District,Other Thoracic Organs,Male,21,2014-2016,0-75+
+Hyderabad District,Bone,Male,47,2014-2016,0-75+
+Hyderabad District,Melanoma of Skin,Male,77,2014-2016,0-75+
+Hyderabad District,Other Skin,Male,8,2014-2016,0-75+
+Hyderabad District,Mesothelioma,Male,0,2014-2016,0-75+
+Hyderabad District,Kaposi Sarcoma,Male,0,2014-2016,0-75+
+Hyderabad District,Conn. and Soft Tissue,Male,78,2014-2016,0-75+
+Hyderabad District,Breast,Male,42,2014-2016,0-75+
+Hyderabad District,Penis,Male,45,2014-2016,0-75+
+Hyderabad District,Prostate,Male,241,2014-2016,0-75+
+Hyderabad District,Testis,Male,52,2014-2016,0-75+
+Hyderabad District,Other Male Genital,Male,3,2014-2016,0-75+
+Hyderabad District,Kidney etc.,Male,101,2014-2016,0-75+
+Hyderabad District,Renal Pelvis,Male,3,2014-2016,0-75+
+Hyderabad District,Ureter,Male,2,2014-2016,0-75+
+Hyderabad District,Bladder,Male,87,2014-2016,0-75+
+Hyderabad District,Uns. Urinary Organ,Male,0,2014-2016,0-75+
+Hyderabad District,Eye,Male,14,2014-2016,0-75+
+Hyderabad District,"Brain, Nervous System",Male,145,2014-2016,0-75+
+Hyderabad District,Thyroid,Male,84,2014-2016,0-75+
+Hyderabad District,Adrenal Gland,Male,2,2014-2016,0-75+
+Hyderabad District,Hodgkins Disease,Male,71,2014-2016,0-75+
+Hyderabad District,NHL,Male,235,2014-2016,0-75+
+Hyderabad District,Malignant Imn.Prol D,Male,0,2014-2016,0-75+
+Hyderabad District,Multiple Myeloma,Male,78,2014-2016,0-75+
+Hyderabad District,Lymphoid Leukaemia,Male,154,2014-2016,0-75+
+Hyderabad District,Myeloid Leukaemia,Male,154,2014-2016,0-75+
+Hyderabad District,Leukaemia Uns,Male,3,2014-2016,0-75+
+Hyderabad District,"CMD, O&U, LHM",Male,9,2014-2016,0-75+
+Hyderabad District,Other and Unspecified,Male,126,2014-2016,0-75+
+Hyderabad District,Lip,Female,5,2014-2016,0-75+
+Hyderabad District,Tongue,Female,149,2014-2016,0-75+
+Hyderabad District,Mouth,Female,193,2014-2016,0-75+
+Hyderabad District,Salivary Gland,Female,29,2014-2016,0-75+
+Hyderabad District,Tonsil,Female,6,2014-2016,0-75+
+Hyderabad District,Oth. Oropharynx,Female,11,2014-2016,0-75+
+Hyderabad District,Nasopharynx,Female,13,2014-2016,0-75+
+Hyderabad District,Hypopharynx,Female,72,2014-2016,0-75+
+Hyderabad District,Pharynx Unspecified,Female,2,2014-2016,0-75+
+Hyderabad District,Oesophagus,Female,140,2014-2016,0-75+
+Hyderabad District,Stomach,Female,160,2014-2016,0-75+
+Hyderabad District,Small Intenstine,Female,12,2014-2016,0-75+
+Hyderabad District,Colon,Female,140,2014-2016,0-75+
+Hyderabad District,Rectum,Female,121,2014-2016,0-75+
+Hyderabad District,Anus and Anal Canal,Female,42,2014-2016,0-75+
+Hyderabad District,Liver,Female,55,2014-2016,0-75+
+Hyderabad District,Gallbladder etc,Female,62,2014-2016,0-75+
+Hyderabad District,Pancreas,Female,55,2014-2016,0-75+
+Hyderabad District,"Nose, Sinus, etc ",Female,15,2014-2016,0-75+
+Hyderabad District,Larynx,Female,9,2014-2016,0-75+
+Hyderabad District,Lung etc.,Female,262,2014-2016,0-75+
+Hyderabad District,Other Thoracic Organs,Female,7,2014-2016,0-75+
+Hyderabad District,Bone,Female,42,2014-2016,0-75+
+Hyderabad District,Melanoma of Skin,Female,57,2014-2016,0-75+
+Hyderabad District,Other skin,Female,1,2014-2016,0-75+
+Hyderabad District,Mesothelioma,Female,0,2014-2016,0-75+
+Hyderabad District,Kaposi Sarcoma,Female,1,2014-2016,0-75+
+Hyderabad District,Conn. and Soft Tissue,Female,75,2014-2016,0-75+
+Hyderabad District,Breast,Female,2291,2014-2016,0-75+
+Hyderabad District,Vulva,Female,19,2014-2016,0-75+
+Hyderabad District,Vagina,Female,31,2014-2016,0-75+
+Hyderabad District,Cervix Uteri,Female,563,2014-2016,0-75+
+Hyderabad District,Corpus Uteri,Female,353,2014-2016,0-75+
+Hyderabad District,Uterus Unspecified,Female,16,2014-2016,0-75+
+Hyderabad District,Ovary etc,Female,445,2014-2016,0-75+
+Hyderabad District,Other Female Genital ,Female,5,2014-2016,0-75+
+Hyderabad District,Placenta,Female,1,2014-2016,0-75+
+Hyderabad District,Kidney etc.,Female,41,2014-2016,0-75+
+Hyderabad District,Renal Pelvis,Female,1,2014-2016,0-75+
+Hyderabad District,Ureter,Female,1,2014-2016,0-75+
+Hyderabad District,Bladder,Female,29,2014-2016,0-75+
+Hyderabad District,Uns. Urinary Organ,Female,1,2014-2016,0-75+
+Hyderabad District,Eye,Female,16,2014-2016,0-75+
+Hyderabad District,"Brain, Nervous System",Female,92,2014-2016,0-75+
+Hyderabad District,Thyroid,Female,211,2014-2016,0-75+
+Hyderabad District,Adrenal Gland,Female,5,2014-2016,0-75+
+Hyderabad District,Hodgkins Disease,Female,37,2014-2016,0-75+
+Hyderabad District,NHL,Female,185,2014-2016,0-75+
+Hyderabad District,Malignant Imn.Prol D,Female,0,2014-2016,0-75+
+Hyderabad District,Multiple Myeloma,Female,67,2014-2016,0-75+
+Hyderabad District,Lymphoid Leukaemia,Female,74,2014-2016,0-75+
+Hyderabad District,Myeloid Leukaemia,Female,141,2014-2016,0-75+
+Hyderabad District,Leukaemia Uns,Female,1,2014-2016,0-75+
+Hyderabad District,"CMD, O&U, LHM",Female,9,2014-2016,0-75+
+Hyderabad District,Other and Unspecified,Female,82,2014-2016,0-75+

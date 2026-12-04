@@ -1,0 +1,8 @@
+variable,spearman_rho,p_value,n
+temperature_celsius,0.176,0.627,10
+humidity,-0.127,0.726,10
+air_quality_PM2.5,-0.115,0.751,10
+air_quality_PM10,-0.152,0.676,10
+precip_mm,-0.83,0.003,10
+wind_kph,0.188,0.603,10
+uv_index,0.527,0.117,10

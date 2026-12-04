@@ -1,0 +1,10 @@
+column,lower,upper,outliers,pct
+Age,-15.5,124.5,0,0.0
+Genetic_Risk,-5.0,15.0,0,0.0
+Air_Pollution,-5.0,15.0,0,0.0
+Alcohol_Use,-5.0,15.0,0,0.0
+Smoking,-5.0,15.0,0,0.0
+Obesity_Level,-5.0,15.0,0,0.0
+Treatment_Cost_USD,-42633.51750000001,147552.46250000002,0,0.0
+Survival_Years,-5.0,15.0,0,0.0
+Target_Severity_Score,1.63,8.27,151,0.3

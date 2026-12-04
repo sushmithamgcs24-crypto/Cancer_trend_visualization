@@ -1,0 +1,107 @@
+City,Site of Cancer,Sex,Number of Incident Cancer,Time-Frame,Cumulative Age Range,State,Fraction of Total Population
+Chennai,Lip,Male,56,2012-2016,0-75+,Tamil Nadu,0.00000471377932
+Chennai,Tongue,Male,1010,2012-2016,0-75+,Tamil Nadu,0.00008501637702
+Chennai,Mouth,Male,1242,2012-2016,0-75+,Tamil Nadu,0.0001045448913
+Chennai,Salivary Gland,Male,85,2012-2016,0-75+,Tamil Nadu,0.00000715484361
+Chennai,Tonsil,Male,122,2012-2016,0-75+,Tamil Nadu,0.00001026930495
+Chennai,Oth. Oropharynx,Male,209,2012-2016,0-75+,Tamil Nadu,0.00001759249782
+Chennai,Nasopharynx,Male,69,2012-2016,0-75+,Tamil Nadu,0.000005808049519
+Chennai,Hypopharynx,Male,403,2012-2016,0-75+,Tamil Nadu,0.00003392237618
+Chennai,Pharynx Unspecified,Male,88,2012-2016,0-75+,Tamil Nadu,0.000007407367502
+Chennai,Oseophagus,Male,534,2012-2016,0-75+,Tamil Nadu,0.0000449492528
+Chennai,Stomach,Male,1265,2012-2016,0-75+,Tamil Nadu,0.0001064809078
+Chennai,Small Intenstine,Male,54,2012-2016,0-75+,Tamil Nadu,0.000004545430058
+Chennai,Colon,Male,508,2012-2016,0-75+,Tamil Nadu,0.0000427607124
+Chennai,Rectum,Male,543,2012-2016,0-75+,Tamil Nadu,0.00004570682448
+Chennai,Anus and Anal Canal,Male,64,2012-2016,0-75+,Tamil Nadu,0.000005387176365
+Chennai,Liver,Male,556,2012-2016,0-75+,Tamil Nadu,0.00004680109467
+Chennai,Gallbladder etc,Male,199,2012-2016,0-75+,Tamil Nadu,0.00001675075151
+Chennai,Pancreas,Male,255,2012-2016,0-75+,Tamil Nadu,0.00002146453083
+Chennai,"Nose, Sinus, etc ",Male,70,2012-2016,0-75+,Tamil Nadu,0.00000589222415
+Chennai,Larynx,Male,558,2012-2016,0-75+,Tamil Nadu,0.00004696944394
+Chennai,Lung etc.,Male,1397,2012-2016,0-75+,Tamil Nadu,0.0001175919591
+Chennai,Other Thoracic Organs,Male,29,2012-2016,0-75+,Tamil Nadu,0.000002441064291
+Chennai,Bone,Male,135,2012-2016,0-75+,Tamil Nadu,0.00001136357515
+Chennai,Melanoma of Skin,Male,44,2012-2016,0-75+,Tamil Nadu,0.000003703683751
+Chennai,Other Skin,Male,179,2012-2016,0-75+,Tamil Nadu,0.0000150672589
+Chennai,Mesothelioma,Male,15,2012-2016,0-75+,Tamil Nadu,0.000001262619461
+Chennai,Kaposi Sarcoma,Male,1,2012-2016,0-75+,Tamil Nadu,0.00000008417463071
+Chennai,Conn. and Soft Tissue,Male,160,2012-2016,0-75+,Tamil Nadu,0.00001346794091
+Chennai,Breast,Male,77,2012-2016,0-75+,Tamil Nadu,0.000006481446565
+Chennai,Penis,Male,142,2012-2016,0-75+,Tamil Nadu,0.00001195279756
+Chennai,Prostate,Male,901,2012-2016,0-75+,Tamil Nadu,0.00007584134227
+Chennai,Testis,Male,68,2012-2016,0-75+,Tamil Nadu,0.000005723874888
+Chennai,Other Male Genital,Male,3,2012-2016,0-75+,Tamil Nadu,0.0000002525238921
+Chennai,Kidney etc.,Male,227,2012-2016,0-75+,Tamil Nadu,0.00001910764117
+Chennai,Renal Pelvis,Male,0,2012-2016,0-75+,Tamil Nadu,0
+Chennai,Ureter,Male,11,2012-2016,0-75+,Tamil Nadu,0.0000009259209378
+Chennai,Bladder,Male,380,2012-2016,0-75+,Tamil Nadu,0.00003198635967
+Chennai,Uns. Urinary Organ,Male,10,2012-2016,0-75+,Tamil Nadu,0.0000008417463071
+Chennai,Eye,Male,39,2012-2016,0-75+,Tamil Nadu,0.000003282810598
+Chennai,"Brain, Nervous System",Male,373,2012-2016,0-75+,Tamil Nadu,0.00003139713725
+Chennai,Thyroid,Male,147,2012-2016,0-75+,Tamil Nadu,0.00001237367071
+Chennai,Adrenal Gland,Male,27,2012-2016,0-75+,Tamil Nadu,0.000002272715029
+Chennai,Hodgkins Disease,Male,150,2012-2016,0-75+,Tamil Nadu,0.00001262619461
+Chennai,NHL,Male,539,2012-2016,0-75+,Tamil Nadu,0.00004537012595
+Chennai,Malignant Imn.Prol D,Male,0,2012-2016,0-75+,Tamil Nadu,0
+Chennai,Multiple Myeloma,Male,233,2012-2016,0-75+,Tamil Nadu,0.00001961268896
+Chennai,Lymphoid Leukaemia,Male,233,2012-2016,0-75+,Tamil Nadu,0.00001961268896
+Chennai,Myeloid Leukaemia,Male,321,2012-2016,0-75+,Tamil Nadu,0.00002702005646
+Chennai,Leukaemia Uns,Male,54,2012-2016,0-75+,Tamil Nadu,0.000004545430058
+Chennai,"CMD, O&U, LHM",Male,10,2012-2016,0-75+,Tamil Nadu,0.0000008417463071
+Chennai,Other and Unspecified,Male,673,2012-2016,0-75+,Tamil Nadu,0.00005664952647
+Chennai,Lip,Female,24,2012-2016,0-75+,Tamil Nadu,0.000002019437762
+Chennai,Tongue,Female,293,2012-2016,0-75+,Tamil Nadu,0.00002465396934
+Chennai,Mouth,Female,505,2012-2016,0-75+,Tamil Nadu,0.00004249233623
+Chennai,Salivary Gland,Female,59,2012-2016,0-75+,Tamil Nadu,0.000004964451164
+Chennai,Tonsil,Female,25,2012-2016,0-75+,Tamil Nadu,0.000002103581002
+Chennai,Oth. Oropharynx,Female,40,2012-2016,0-75+,Tamil Nadu,0.000003365729603
+Chennai,Nasopharynx,Female,42,2012-2016,0-75+,Tamil Nadu,0.000003534016083
+Chennai,Hypopharynx,Female,192,2012-2016,0-75+,Tamil Nadu,0.00001615550209
+Chennai,Pharynx Unspecified,Female,48,2012-2016,0-75+,Tamil Nadu,0.000004038875523
+Chennai,Oesophagus,Female,424,2012-2016,0-75+,Tamil Nadu,0.00003567673379
+Chennai,Stomach,Female,654,2012-2016,0-75+,Tamil Nadu,0.000055029679
+Chennai,Small Intenstine,Female,30,2012-2016,0-75+,Tamil Nadu,0.000002524297202
+Chennai,Colon,Female,453,2012-2016,0-75+,Tamil Nadu,0.00003811688775
+Chennai,Rectum,Female,374,2012-2016,0-75+,Tamil Nadu,0.00003146957178
+Chennai,Anus and Anal Canal,Female,86,2012-2016,0-75+,Tamil Nadu,0.000007236318646
+Chennai,Liver,Female,199,2012-2016,0-75+,Tamil Nadu,0.00001674450477
+Chennai,Gallbladder etc,Female,203,2012-2016,0-75+,Tamil Nadu,0.00001708107773
+Chennai,Pancreas,Female,165,2012-2016,0-75+,Tamil Nadu,0.00001388363461
+Chennai,"Nose, Sinus, etc ",Female,44,2012-2016,0-75+,Tamil Nadu,0.000003702302563
+Chennai,Larynx,Female,81,2012-2016,0-75+,Tamil Nadu,0.000006815602445
+Chennai,Lung etc.,Female,555,2012-2016,0-75+,Tamil Nadu,0.00004669949824
+Chennai,Other Thoracic Organs,Female,20,2012-2016,0-75+,Tamil Nadu,0.000001682864801
+Chennai,Bone,Female,103,2012-2016,0-75+,Tamil Nadu,0.000008666753727
+Chennai,Melanoma of Skin,Female,49,2012-2016,0-75+,Tamil Nadu,0.000004123018763
+Chennai,Other skin,Female,136,2012-2016,0-75+,Tamil Nadu,0.00001144348065
+Chennai,Mesothelioma,Female,3,2012-2016,0-75+,Tamil Nadu,0.0000002524297202
+Chennai,Kaposi Sarcoma,Female,0,2012-2016,0-75+,Tamil Nadu,0
+Chennai,Conn. and Soft Tissue,Female,143,2012-2016,0-75+,Tamil Nadu,0.00001203248333
+Chennai,Breast,Female,1564,2012-2016,0-75+,Tamil Nadu,0.0001316000275
+Chennai,Vulva,Female,52,2012-2016,0-75+,Tamil Nadu,0.000004375448483
+Chennai,Vagina,Female,73,2012-2016,0-75+,Tamil Nadu,0.000006142456525
+Chennai,Cervix Uteri,Female,1865,2012-2016,0-75+,Tamil Nadu,0.0001569271427
+Chennai,Corpus Uteri,Female,773,2012-2016,0-75+,Tamil Nadu,0.00006504272457
+Chennai,Uterus Unspecified,Female,82,2012-2016,0-75+,Tamil Nadu,0.000006899745685
+Chennai,Ovary etc,Female,1027,2012-2016,0-75+,Tamil Nadu,0.00008641510755
+Chennai,Other Female Genital ,Female,6,2012-2016,0-75+,Tamil Nadu,0.0000005048594404
+Chennai,Placenta,Female,6,2012-2016,0-75+,Tamil Nadu,0.0000005048594404
+Chennai,Kidney etc.,Female,126,2012-2016,0-75+,Tamil Nadu,0.00001060204825
+Chennai,Renal Pelvis,Female,0,2012-2016,0-75+,Tamil Nadu,0
+Chennai,Ureter,Female,3,2012-2016,0-75+,Tamil Nadu,0.0000002524297202
+Chennai,Bladder,Female,124,2012-2016,0-75+,Tamil Nadu,0.00001043376177
+Chennai,Uns. Urinary Organ,Female,3,2012-2016,0-75+,Tamil Nadu,0.0000002524297202
+Chennai,Eye,Female,17,2012-2016,0-75+,Tamil Nadu,0.000001430435081
+Chennai,"Brain, Nervous System",Female,260,2012-2016,0-75+,Tamil Nadu,0.00002187724242
+Chennai,Thyroid,Female,356,2012-2016,0-75+,Tamil Nadu,0.00002995499346
+Chennai,Adrenal Gland,Female,17,2012-2016,0-75+,Tamil Nadu,0.000001430435081
+Chennai,Hodgkins Disease,Female,92,2012-2016,0-75+,Tamil Nadu,0.000007741178086
+Chennai,NHL,Female,365,2012-2016,0-75+,Tamil Nadu,0.00003071228262
+Chennai,Malignant Imn.Prol D,Female,0,2012-2016,0-75+,Tamil Nadu,0
+Chennai,Multiple Myeloma,Female,143,2012-2016,0-75+,Tamil Nadu,0.00001203248333
+Chennai,Lymphoid Leukaemia,Female,150,2012-2016,0-75+,Tamil Nadu,0.00001262148601
+Chennai,Myeloid Leukaemia,Female,261,2012-2016,0-75+,Tamil Nadu,0.00002196138566
+Chennai,Leukaemia Uns,Female,57,2012-2016,0-75+,Tamil Nadu,0.000004796164684
+Chennai,"CMD, O&U, LHM",Female,2,2012-2016,0-75+,Tamil Nadu,0.0000001682864801
+Chennai,Other and Unspecified,Female,529,2012-2016,0-75+,Tamil Nadu,0.000044511774

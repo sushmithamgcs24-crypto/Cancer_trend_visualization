@@ -1,0 +1,7 @@
+dataset,step,rows_before,rows_after,note
+cancer,remove duplicates,50000,50000,"0 exact, 0 repeated IDs"
+cancer,remove invalid entries,50000,50000,
+country,remove duplicates,204,192,12 exact duplicates
+country,remove invalid entries,192,192,
+weather,parse timestamps,170928,170928,
+weather,remove duplicates,170928,170927,same location and timestamp

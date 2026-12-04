@@ -1,0 +1,14 @@
+,dtype_before,dtype_after
+name,str,string
+iso2,str,str
+region,str,category
+population,float64,float64
+gdp,float64,float64
+gdp_per_capita,float64,float64
+life_expectancy_male,float64,float64
+life_expectancy_female,float64,float64
+infant_mortality,float64,float64
+pop_density,float64,float64
+urban_population,float64,float64
+fertility,float64,float64
+co2_emissions,float64,float64

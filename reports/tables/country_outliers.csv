@@ -1,0 +1,5 @@
+column,lower_fence,upper_fence,n_outliers,pct_outliers,min,max
+gdp_per_capita,-20937.55,40089.25,25,13.09,99.6,185835.0
+life_expectancy_male,48.85,90.45,0,0.0,50.4,81.7
+life_expectancy_female,51.35,97.35,0,0.0,54.8,87.5
+pop_density,-231.0,480.8,14,7.29,2.1,26373.8

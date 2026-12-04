@@ -1,0 +1,17 @@
+,dtype_before,dtype_after
+Age,int64,Int64
+Air_Pollution,float64,float64
+Alcohol_Use,float64,float64
+Cancer_Stage,str,category
+Cancer_Type,str,category
+Country_Name,,category
+Country_Region,str,category
+Gender,str,category
+Genetic_Risk,float64,float64
+Obesity_Level,float64,float64
+Patient_ID,str,string
+Smoking,float64,float64
+Survival_Years,float64,float64
+Target_Severity_Score,float64,float64
+Treatment_Cost_USD,float64,float64
+Year,int64,Int64
